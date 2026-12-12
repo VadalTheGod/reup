@@ -1,0 +1,233 @@
+{
+ "0": {
+  "word": "child",
+  "meaning": [
+   "dziecko"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ],
+  "level": "A1"
+ },
+ "1": {
+  "word": "city",
+  "meaning": [
+   "miasto"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "2": {
+  "word": "stop",
+  "meaning": [
+   "zatrzymać",
+   "przestać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "3": {
+  "word": "happy",
+  "meaning": [
+   "szczęśliwy"
+  ],
+  "partOfSpeech": [
+   "adj"
+  ]
+ },
+ "4": {
+  "word": "run",
+  "meaning": [
+   "biegać",
+   "biec",
+   "prowadzić",
+   "działać",
+   "kandydować",
+   "płynąć",
+   "ciec",
+   "zarządzać",
+   "przebiegać",
+   "kursować"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "5": {
+  "word": "quick",
+  "meaning": [
+   "szybki"
+  ],
+  "partOfSpeech": [
+   "adj"
+  ]
+ },
+ "6": {
+  "word": "man",
+  "meaning": [
+   "mężczyzna"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "7": {
+  "word": "café",
+  "meaning": [
+   "kawiarnia"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "8": {
+  "word": "use",
+  "meaning": [
+   "używać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "9": {
+  "word": "new",
+  "meaning": [
+   "nowy"
+  ],
+  "partOfSpeech": [
+   "adj"
+  ]
+ },
+ "10": {
+  "word": "news",
+  "meaning": [
+   "wiadomości"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "11": {
+  "word": "saw",
+  "meaning": [
+   "piła"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "12": {
+  "word": "see",
+  "meaning": [
+   "widzieć"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "13": {
+  "word": "quickly",
+  "meaning": [
+   "szybko"
+  ],
+  "partOfSpeech": [
+   "adv"
+  ]
+ },
+ "14": {
+  "word": "thing",
+  "meaning": [
+   "rzecz",
+   "coś"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ "15": {
+  "word": "remember",
+  "meaning": [
+   "pamiętać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "16": {
+  "word": "suitable",
+  "meaning": [
+   "odpowiedni"
+  ],
+  "partOfSpeech": [
+   "adj"
+  ]
+ },
+ "17": {
+  "word": "find",
+  "meaning": [
+   "znajdować"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "18": {
+  "word": "found",
+  "meaning": [
+   "założyć"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "19": {
+  "word": "look after",
+  "meaning": [
+   "opiekować się",
+   "doglądać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "20": {
+  "word": "find out",
+  "meaning": [
+   "dowiedzieć się",
+   "odkryć"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "21": {
+  "word": "look up",
+  "meaning": [
+   "wyszukać",
+   "sprawdzić"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ "22": {
+  "word": "in front of",
+  "meaning": [
+   "przed"
+  ],
+  "partOfSpeech": [
+   "prep"
+  ]
+ },
+ "23": {
+  "word": "one two three four five",
+  "meaning": [
+   "za długie"
+  ],
+  "partOfSpeech": [
+   "noun"
+  ]
+ }
+}

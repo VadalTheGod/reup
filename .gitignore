@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data-source/krumeto/*.json
+public/dictionary/krumeto.json
+data-source/analysis/
+data-source/extra/
+data-source/backups/
+tests/e2e/test-results/
+tests/e2e/playwright-report/
+test-results/
+playwright-report/
+data-source/krumeto/*.sqlite
+data-source/krumeto/*.zst

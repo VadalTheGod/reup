@@ -1,0 +1,223 @@
+
+> reup@0.3.1 inspect-dictionary
+> node scripts/inspect-dictionary.mjs data-source/krumeto/krumeto.sqlite
+
+
+## table card_tr  (347004 wierszy)
+kolumny: entry_id INTEGER, lang TEXT, ord INTEGER, text TEXT, via TEXT, sense_ord INTEGER
+   {"entry_id":1,"lang":"de","ord":0,"text":"Wörterbuch","via":null,"sense_ord":0}
+   {"entry_id":1,"lang":"es","ord":0,"text":"diccionario","via":null,"sense_ord":0}
+   {"entry_id":1,"lang":"fr","ord":0,"text":"dictionnaire","via":null,"sense_ord":0}
+
+## table collocations  (23634 wierszy)
+kolumny: lemma TEXT, pattern TEXT, count INTEGER, pmi REAL, example_id INTEGER
+   {"lemma":"let","pattern":"going to let","count":269,"pmi":5.87,"example_id":261178}
+   {"lemma":"let","pattern":"let's talk about","count":127,"pmi":11.15,"example_id":42912}
+   {"lemma":"let","pattern":"let's find out","count":100,"pmi":11.41,"example_id":1894549}
+
+## table entries  (793031 wierszy)
+kolumny: id INTEGER, lemma TEXT, pos TEXT, cefr TEXT, zipf REAL, freq_bucket TEXT, hyphenation TEXT, etymology TEXT, usage_notes TEXT, wiki_url TEXT, quality INTEGER, indexable INTEGER, wod INTEGER, transitive INTEGER, countable TEXT, n_senses INTEGER, n_examples INTEGER, n_forms INTEGER, has_ipa INTEGER, has_uk INTEGER, has_ru INTEGER, pos_rank INTEGER, cefr_pos TEXT
+   {"id":1,"lemma":"dictionary","pos":"noun","cefr":"A1","zipf":4.63,"freq_bucket":"top-10000","hyphenation":"dic·tion·a·ry","etymology":"From Middle English dixionare, a learned borrowing from Medieval Latin dictiōnārium, from Latin dictiōnārius, from dictiō (“a speaking”), from dictus, perfect past p
+   {"id":2,"lemma":"dictionary","pos":"verb","cefr":"A1","zipf":4.63,"freq_bucket":"top-10000","hyphenation":"dic·tion·a·ry","etymology":"From Middle English dixionare, a learned borrowing from Medieval Latin dictiōnārium, from Latin dictiōnārius, from dictiō (“a speaking”), from dictus, perfect past p
+   {"id":3,"lemma":"free","pos":"adj","cefr":"A1","zipf":5.39,"freq_bucket":"top-2000","hyphenation":null,"etymology":"From Middle English fre, from Old English frēo, frēoh, frī, friġ, frīoh (“free”), from Proto-West Germanic *frī, from Proto-Germanic *frijaz (“beloved, not in bondage”), from Proto-Ind
+
+## table entry_lessons  (464885 wierszy)
+kolumny: entry_id INTEGER, slug TEXT, reason TEXT, ord INTEGER
+   {"entry_id":2,"slug":"present-simple","reason":"verb","ord":0}
+   {"entry_id":2,"slug":"past-simple-regular","reason":"past form","ord":1}
+   {"entry_id":2,"slug":"present-perfect-intro","reason":"past participle","ord":2}
+
+## table example_count  (61448 wierszy)
+kolumny: lemma TEXT, pos TEXT, n INTEGER, strict INTEGER
+   {"lemma":"$h!t","pos":"adj","n":0,"strict":1}
+   {"lemma":"$h!t","pos":"intj","n":0,"strict":0}
+   {"lemma":"$h!t","pos":"noun","n":0,"strict":1}
+
+## table example_top  (354589 wierszy)
+kolumny: lemma TEXT, sentence_id INTEGER, ord INTEGER
+   {"lemma":"Algeria","sentence_id":8222700,"ord":1}
+   {"lemma":"Algeria","sentence_id":1761404,"ord":2}
+   {"lemma":"Algeria","sentence_id":7861145,"ord":3}
+
+## table form_index  (1038400 wierszy)
+kolumny: form TEXT, entry_id INTEGER, tags TEXT, lemma TEXT
+   {"form":"dictionaries","entry_id":1,"tags":"[\"plural\"]","lemma":"dictionary"}
+   {"form":"dictionnary","entry_id":1,"tags":"[\"alternative\",\"obsolete\"]","lemma":"dictionary"}
+   {"form":"dixnary","entry_id":1,"tags":"[\"alternative\",\"obsolete\",\"pronunciation-spelling\"]","lemma":"dictionary"}
+
+## table form_lead  (878 wierszy)
+kolumny: entry_id INTEGER, base TEXT, base_pos TEXT, tags TEXT
+   {"entry_id":792,"base":"accommodate","base_pos":"verb","tags":"[\"participle\", \"present\"]"}
+   {"entry_id":1034,"base":"table","base_pos":"noun","tags":"[\"plural\"]"}
+   {"entry_id":1097,"base":"be","base_pos":"verb","tags":"[\"plural\", \"present\"]"}
+
+## table forms  (834718 wierszy)
+kolumny: entry_id INTEGER, form TEXT, tags TEXT
+   {"entry_id":1,"form":"dictionaries","tags":"[\"plural\"]"}
+   {"entry_id":1,"form":"dictionnary","tags":"[\"alternative\",\"obsolete\"]"}
+   {"entry_id":1,"form":"dixnary","tags":"[\"alternative\",\"obsolete\",\"pronunciation-spelling\"]"}
+
+## table lemma_rel  (90787 wierszy)
+kolumny: src TEXT, src_pos TEXT, rel TEXT, dst TEXT, dst_pos TEXT
+   {"src":".22-caliber","src_pos":"adj","rel":"pertainym","dst":"caliber","dst_pos":"noun"}
+   {"src":".22-calibre","src_pos":"adj","rel":"pertainym","dst":"calibre","dst_pos":"noun"}
+   {"src":".22 caliber","src_pos":"adj","rel":"pertainym","dst":"caliber","dst_pos":"noun"}
+
+## table lessons  (145 wierszy)
+kolumny: slug TEXT, level TEXT, title TEXT, summary TEXT, tense TEXT, form_tags TEXT, lemmas TEXT, words TEXT, related TEXT, updated TEXT
+   {"slug":"academic-vocabulary","level":"B2","title":"Academic vocabulary","summary":"The general words found in texts across all university subjects, such as analyse, evidence, significant and approach: word families, collocations and common traps.","tense":null,"form_tags":"[]","lemmas":"[\"analyse\
+   {"slug":"academic-writing-style","level":"C1","title":"Academic writing style","summary":"What makes writing academic: formal and precise vocabulary, an impersonal voice, careful claims and clear paragraphs, with typical calques to avoid.","tense":null,"form_tags":"[]","lemmas":"[\"academic\",\"form
+   {"slug":"adjective-order","level":"B1","title":"Adjective order: a lovely old wooden table","summary":"The usual order of two or more adjectives before a noun: opinion, size, age, shape, colour, origin, material, purpose. When to use a comma or and between them, and why native speakers rarely use mo
+
+## table license_notice  (2 wierszy)
+kolumny: name TEXT, text TEXT
+   {"name":"LICENSE-DATA.md","text":"# Krumeto dataset — license and attribution\n\nThis file accompanies `krumeto-data-2026-10-25.sqlite.zst`, the compiled dictionary\ndatabase used by Krumeto. It is an adaptation of the sources below.\n\n## Licence: our compilation, and the parts inside\n\n- **The co
+   {"name":"THIRD_PARTY_NOTICES.txt","text":"Krumeto — third-party data, fonts and software\n\nKrumeto's dictionary database is an adaptation of the sources below and is licensed under\nCreative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0),\nhttps://creativecommons.org/licenses/by-sa
+
+## table links  (1889424 wierszy)
+kolumny: entry_id INTEGER, kind TEXT, target TEXT, sense_id INTEGER, target_entry_id INTEGER, note TEXT, tags TEXT
+   {"entry_id":1,"kind":"hypernym","target":"wordbook","sense_id":1,"target_entry_id":19020,"note":null,"tags":null}
+   {"entry_id":1,"kind":"hypernym","target":"reference work","sense_id":1,"target_entry_id":150361,"note":null,"tags":null}
+   {"entry_id":1,"kind":"hypernym","target":"work","sense_id":1,"target_entry_id":1478,"note":null,"tags":null}
+
+## table meta  (23 wierszy)
+kolumny: key TEXT, value TEXT
+   {"key":"sample","value":"0"}
+   {"key":"freq.source","value":"own-2026-10-16: data/freq.py (Tatoeba, Wikipedia, Google Books Ngram; no SUBTLEX)"}
+   {"key":"surface_forms","value":"1"}
+
+## table phrase_stop  (21067 wierszy)
+kolumny: form TEXT
+   {"form":"aahed"}
+   {"form":"aahing"}
+   {"form":"abandon"}
+
+## table phrase_usage  (4522 wierszy)
+kolumny: entry_id INTEGER, n INTEGER, score REAL
+   {"entry_id":1765,"n":3,"score":3}
+   {"entry_id":1859,"n":5,"score":5}
+   {"entry_id":6029,"n":2,"score":2}
+
+## table pron  (423583 wierszy)
+kolumny: entry_id INTEGER, ipa TEXT, variety TEXT, audio_url TEXT, audio_file TEXT, audio_credit TEXT, audio_license TEXT, audio_page TEXT, source TEXT
+   {"entry_id":1,"ipa":"/ˈdɪk.ʃə.nə.ɹi/","variety":"uk","audio_url":null,"audio_file":null,"audio_credit":null,"audio_license":null,"audio_page":null,"source":"wiktionary"}
+   {"entry_id":1,"ipa":"/ˈdɪk.ʃən.ɹi/","variety":"uk","audio_url":null,"audio_file":null,"audio_credit":null,"audio_license":null,"audio_page":null,"source":"wiktionary"}
+   {"entry_id":1,"ipa":"/ˈdɪkʃ.nə.ɹi/","variety":"uk","audio_url":null,"audio_file":null,"audio_credit":null,"audio_license":null,"audio_page":null,"source":"wiktionary"}
+
+## table sense_examples  (104121 wierszy)
+kolumny: sense_id INTEGER, text TEXT, source TEXT
+   {"sense_id":1,"text":"If you want to know the meaning of a word, look it up in the dictionary.","source":"wiktionary"}
+   {"sense_id":3,"text":"a law dictionary","source":"wiktionary"}
+   {"sense_id":3,"text":"a dictionary of sports","source":"wiktionary"}
+
+## table senses  (1071947 wierszy)
+kolumny: id INTEGER, entry_id INTEGER, ord INTEGER, gloss TEXT, parent_gloss TEXT, tags TEXT, wn_synset TEXT, rank INTEGER
+   {"id":1,"entry_id":1,"ord":0,"gloss":"A reference work listing words or names from one or more languages, usually ordered alphabetically, explaining each term's meanings or senses, often also containing information on its etymology, pronunciation, usage, semantic relations, translations, as well as 
+   {"id":2,"entry_id":1,"ord":1,"gloss":"A synchronic dictionary of a standardised language held to only contain words that are properly part of the language.","parent_gloss":"A reference work listing words or names from one or more languages, usually ordered alphabetically, explaining each term's mean
+   {"id":3,"entry_id":1,"ord":2,"gloss":"A reference work on a particular subject or activity in which the entries are arranged alphabetically; an alphabetical encyclopedia.","parent_gloss":"A reference work listing words or names from one or more languages, usually ordered alphabetically, explaining e
+
+## table sentence_lemma  (15507388 wierszy)
+kolumny: lemma TEXT, sentence_id INTEGER, form TEXT, pos_in_sentence INTEGER, char_start INTEGER, char_end INTEGER, pos TEXT
+   {"lemma":"let","sentence_id":1276,"form":"let's","pos_in_sentence":0,"char_start":0,"char_end":5,"pos":null}
+   {"lemma":"try","sentence_id":1276,"form":"try","pos_in_sentence":1,"char_start":6,"char_end":9,"pos":"verb"}
+   {"lemma":"something","sentence_id":1276,"form":"something","pos_in_sentence":2,"char_start":10,"char_end":19,"pos":"adv"}
+
+## table sentence_links  (4047370 wierszy)
+kolumny: en_id INTEGER, other_id INTEGER, lang TEXT
+   {"en_id":1276,"other_id":471943,"lang":"uk"}
+   {"en_id":1277,"other_id":489967,"lang":"uk"}
+   {"en_id":1282,"other_id":414790,"lang":"uk"}
+
+## table sentences  (5577552 wierszy)
+kolumny: id INTEGER, lang TEXT, text TEXT, username TEXT, license TEXT, quality REAL, cefr_est TEXT, proofread INTEGER, n_words INTEGER
+   {"id":77,"lang":"de","text":"Lass uns etwas versuchen!","username":"ludoviko","license":"CC BY 2.0 FR","quality":0,"cefr_est":null,"proofread":0,"n_words":0}
+   {"id":78,"lang":"de","text":"Ich muss schlafen gehen.","username":"cburgmer","license":"CC BY 2.0 FR","quality":0,"cefr_est":null,"proofread":0,"n_words":0}
+   {"id":80,"lang":"de","text":"Was ist das?","username":"TRANG","license":"CC BY 2.0 FR","quality":0,"cefr_est":null,"proofread":0,"n_words":0}
+
+## table shadowed  (143 wierszy)
+kolumny: entry_id INTEGER, by_lemma TEXT
+   {"entry_id":63,"by_lemma":"August"}
+   {"entry_id":3809,"by_lemma":"Ai"}
+   {"entry_id":3994,"by_lemma":"Ben"}
+
+## table sources  (35 wierszy)
+kolumny: name TEXT, version TEXT, fetched TEXT, license TEXT, url TEXT, bytes INTEGER
+   {"name":"cefrj","version":"2026-09-27","fetched":"2026-09-27","license":"Free for research and commercial use with citation (Tono Lab, TUFS)","url":"https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-vocabulary-profile-1.5.csv","bytes":233214}
+   {"name":"cefrj_grammar","version":null,"fetched":null,"license":"Free for research and commercial use with citation (© Tono Laboratory, TUFS)","url":"https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-grammar-profile-20180315.csv","bytes":72272}
+   {"name":"cmudict","version":"2026-09-27","fetched":"2026-09-27","license":"BSD-2-Clause","url":"https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict","bytes":3618488}
+
+## table suggest  (1956727 wierszy)
+kolumny: term TEXT, entry_id INTEGER, kind TEXT, weight REAL, note TEXT
+   {"term":"dictionary","entry_id":1,"kind":"lemma","weight":7.13,"note":"noun"}
+   {"term":"dictionary","entry_id":2,"kind":"lemma","weight":6.93,"note":"verb"}
+   {"term":"free","entry_id":3,"kind":"lemma","weight":7.89,"note":"adj"}
+
+## table suggest_del  (338445 wierszy)
+kolumny: key TEXT, term TEXT, entry_id INTEGER, weight REAL
+   {"key":"'chnge","term":"'Change","entry_id":586197,"weight":5.81}
+   {"key":"'change","term":"'Change","entry_id":586197,"weight":5.81}
+   {"key":"change","term":"'Change","entry_id":586197,"weight":5.81}
+
+## table suggest_fts  (1956727 wierszy)
+kolumny: term
+   {"term":"dictionary"}
+   {"term":"dictionary"}
+   {"term":"free"}
+
+## table suggest_fts_config  (1 wierszy)
+kolumny: k, v
+   {"k":"version","v":4}
+
+## table suggest_fts_data  (11856 wierszy)
+kolumny: id INTEGER, block BLOB
+   {"id":1,"block":{"0":247,"1":182,"2":119,"3":129,"4":167,"5":223,"6":66}}
+   {"id":10,"block":{"0":0,"1":0,"2":0,"3":0,"4":8,"5":19,"6":179,"7":141,"8":115,"9":0,"10":6,"11":28,"12":1,"13":1,"14":8,"15":1,"16":1,"17":9,"18":1,"19":1,"20":13,"21":1,"22":1,"23":14,"24":1,"25":1,"26":15,"27":1,"28":1,"29":0,"30":3,"31":26,"32":1,"33":2,"34":27,"35":1,"36":2,"37":29,"38":1,"39":
+   {"id":137438953473,"block":{"0":0,"1":0,"2":15,"3":98,"4":2,"5":48,"6":48,"7":134,"8":138,"9":109,"10":2,"11":4,"12":133,"13":198,"14":66,"15":2,"16":4,"17":247,"18":14,"19":2,"20":4,"21":235,"22":201,"23":83,"24":2,"25":4,"26":1,"27":2,"28":4,"29":1,"30":2,"31":4,"32":2,"33":2,"34":48,"35":48,"36":
+
+## table suggest_fts_docsize  (1956727 wierszy)
+kolumny: id INTEGER, sz BLOB
+   {"id":1,"sz":{"0":1}}
+   {"id":2,"sz":{"0":1}}
+   {"id":3,"sz":{"0":1}}
+
+## table suggest_fts_idx  (7373 wierszy)
+kolumny: segid, term, pgno
+   {"segid":1,"term":{},"pgno":2}
+   {"segid":1,"term":{"0":48,"1":97,"2":99,"3":116,"4":101},"pgno":4}
+   {"segid":1,"term":{"0":48,"1":97,"2":109,"3":105,"4":110,"5":111},"pgno":6}
+
+## table suggest_short  (10003 wierszy)
+kolumny: prefix TEXT, term TEXT, entry_id INTEGER, kind TEXT, weight REAL, note TEXT
+   {"prefix":"'","term":"'m","entry_id":23316,"kind":"lemma","weight":6.79,"note":"verb"}
+   {"prefix":"'","term":"'way","entry_id":364288,"kind":"lemma","weight":6.300000000000001,"note":"adv"}
+   {"prefix":"'","term":"'Change","entry_id":586197,"kind":"lemma","weight":5.81,"note":"noun"}
+
+## table synset_examples  (49723 wierszy)
+kolumny: synset_id TEXT, text TEXT
+   {"synset_id":"oewn-00001740-a","text":"able to swim"}
+   {"synset_id":"oewn-00001740-a","text":"she was able to program her computer"}
+   {"synset_id":"oewn-00001740-a","text":"we were at last able to buy a car"}
+
+## table synset_lemmas  (212478 wierszy)
+kolumny: synset_id TEXT, lemma TEXT, ord INTEGER, sense_rank INTEGER
+   {"synset_id":"oewn-00001740-a","lemma":"able","ord":0,"sense_rank":1}
+   {"synset_id":"oewn-00001740-n","lemma":"entity","ord":0,"sense_rank":1}
+   {"synset_id":"oewn-00001740-r","lemma":"a cappella","ord":0,"sense_rank":1}
+
+## table synset_rel  (214714 wierszy)
+kolumny: src TEXT, rel TEXT, dst TEXT
+   {"src":"oewn-00001740-a","rel":"attribute","dst":"oewn-05207437-n"}
+   {"src":"oewn-00001740-a","rel":"attribute","dst":"oewn-05624029-n"}
+   {"src":"oewn-00001740-n","rel":"hyponym","dst":"oewn-00001930-n"}
+
+## table synsets  (120630 wierszy)
+kolumny: id TEXT, pos TEXT, definition TEXT
+   {"id":"oewn-00001740-a","pos":"adj","definition":"(usually followed by ‘to’) having the necessary means or skill or know-how or authority to do something"}
+   {"id":"oewn-00001740-n","pos":"noun","definition":"that which is perceived or known or inferred to have its own distinct existence (living or nonliving)"}
+   {"id":"oewn-00001740-r","pos":"adv","definition":"without musical accompaniment"}
+
+## table translations  (997395 wierszy)
+kolumny: id INTEGER, entry_id INTEGER, sense_id INTEGER, lang TEXT, text TEXT, roman TEXT, sense_text TEXT, tags TEXT, src_sense_id INTEGER, src_entry_id INTEGER
+   {"id":1,"entry_id":1,"sense_id":1,"lang":"fr","text":"dictionnaire","roman":null,"sense_text":"reference work of words and their meanings","tags":null,"src_sense_id":null,"src_entry_id":1}
+   {"id":2,"entry_id":1,"sense_id":1,"lang":"fr","text":"dico","roman":null,"sense_text":"reference work of words and their meanings","tags":"[\"informal\"]","src_sense_id":null,"src_entry_id":1}
+   {"id":3,"entry_id":1,"sense_id":1,"lang":"de","text":"Wörterbuch","roman":null,"sense_text":"reference work of words and their meanings","tags":null,"src_sense_id":null,"src_entry_id":1}

@@ -1,0 +1,40 @@
+{
+  "name": "reup",
+  "version": "0.5.5",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "download-dictionary": "node scripts/download-dictionary.mjs",
+    "build-dictionary": "node scripts/build-dictionary.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:browser": "node tests/browser/pwa.test.mjs && node tests/browser/offline.test.mjs && node tests/browser/smoke.test.mjs && node tests/browser/mobile.test.mjs && node tests/browser/reader-ui.test.mjs && node tests/browser/gate.test.mjs && node tests/browser/safety.test.mjs",
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.mjs",
+    "inspect-dictionary": "node scripts/inspect-dictionary.mjs",
+    "setup": "node --no-warnings scripts/setup.mjs",
+    "check-word": "node --no-warnings scripts/check-word.mjs",
+    "remap": "node --no-warnings scripts/remap.mjs",
+    "deploy": "node scripts/deploy-pages.mjs",
+    "check-site": "node scripts/check-site.mjs",
+    "quiz-sample": "node scripts/quiz-sample.mjs",
+    "analyze-book": "node scripts/analyze-book.mjs",
+    "merge-own": "node scripts/merge-own.mjs",
+    "check": "node scripts/check-modules.mjs"
+  },
+  "dependencies": {
+    "epubjs": "^0.3.93",
+    "idb": "^8.0.2",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "vite": "^6.1.0",
+    "typescript": "^5.6.0"
+  },
+  "description": "REUP — Read English. Understand Polish. Czytnik EPUB z lokalnym tłumaczeniem EN→PL (PWA, offline)."
+}

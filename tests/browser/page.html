@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>offline test</title></head>
+<body><div id="out">start</div>
+<script type="module">
+import { createDictionary } from "./src/dictionary.js";
+import { registerOffline } from "./src/offline.js";
+const dict = createDictionary({ baseUrl: new URL("dictionary/", document.baseURI).href });
+await dict.load();
+window.__dict = dict;
+window.__lookup = (w) => dict.lookup(w).hits.map((h) => `${h.source}:${h.matchedWord}:${h.translations[0]}`);
+document.getElementById("out").textContent = JSON.stringify(dict.state);
+window.__ready = true;
+if (!sessionStorage.getItem("no-sw")) window.__swOk = await registerOffline({ extraUrls: ["dictionary/krumeto.json", "dictionary/own.json"], onUpdate: (apply) => { window.__applyUpdate = apply; window.__updateReady = true; } });
+window.__swDone = true;
+</script></body></html>

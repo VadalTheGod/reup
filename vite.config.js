@@ -1,0 +1,7 @@
+import { defineConfig } from "vite";
+import { readFileSync } from "node:fs";
+
+const { version } = JSON.parse(readFileSync(new URL("./package.json", import.meta.url), "utf8"));
+
+// Ścieżki względne: aplikację można wystawić z dowolnego katalogu (także z podkatalogu hostingu).
+export default defineConfig({ base: "./", define: { __APP_VERSION__: JSON.stringify(version) } });

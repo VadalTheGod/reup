@@ -1,0 +1,91 @@
+[
+ {
+  "word": "enter",
+  "meaning": [
+   "wchodzić",
+   "wpisywać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ],
+  "level": "A1"
+ },
+ {
+  "word": "enter",
+  "meaning": [
+   "wejść",
+   "wchodzić"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ]
+ },
+ {
+  "word": "go",
+  "meaning": [
+   "iść",
+   "jechać"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ],
+  "level": "A1"
+ },
+ {
+  "word": "a bit",
+  "meaning": [
+   "trochę"
+  ],
+  "partOfSpeech": [
+   "adv"
+  ]
+ },
+ {
+  "word": "empty",
+  "meaning": [],
+  "partOfSpeech": [
+   "adj"
+  ]
+ },
+ {
+  "word": "Apple",
+  "meaning": "jabłko",
+  "partOfSpeech": [
+   "noun"
+  ]
+ },
+ {
+  "word": "1984",
+  "meaning": [
+   "rok"
+  ]
+ },
+ {
+  "word": "about",
+  "meaning": [
+   "o",
+   "około",
+   "dotyczący"
+  ],
+  "partOfSpeech": [
+   "prep",
+   "adv"
+  ],
+  "level": "A1"
+ },
+ {
+  "word": "be",
+  "meaning": [
+   "być",
+   "istnieć"
+  ],
+  "partOfSpeech": [
+   "verb"
+  ],
+  "level": "A1"
+ },
+ {
+  "nothing": "here"
+ },
+ null
+]
