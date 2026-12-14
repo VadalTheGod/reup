@@ -49,11 +49,13 @@ test("offline: po pierwszym wczytaniu aplikacja i biblioteka działają bez siec
   await page.setInputFiles("#file-input", { name: "sample.epub", mimeType: "application/epub+zip", buffer: epub });
   await expect(page.locator(".book-card")).toHaveCount(1);
   await page.evaluate(() => navigator.serviceWorker.ready);
-  await page.waitForFunction(async () => {                    // aplikacja dogrywa zasoby do pamięci podręcznej po rejestracji Service Workera
+  await page.waitForFunction(async () => {                    // Service Worker dogrywa zasoby w tle; największy (skrypt aplikacji) zapisuje się na końcu
     const name = (await caches.keys()).find((k) => k.startsWith("reup-"));
     if (!name) return false;
-    const urls = (await (await caches.open(name)).keys()).map((r) => r.url);
-    return urls.length > 3 && urls.some((u) => /\/dictionary\/own\.json$/.test(u));
+    const cached = new Set((await (await caches.open(name)).keys()).map((r) => r.url));
+    const need = [new URL("./", document.baseURI).href, new URL("dictionary/own.json", document.baseURI).href,
+      ...[...document.querySelectorAll('script[src], link[rel="stylesheet"]')].map((e) => e.src || e.href)];
+    return need.every((u) => cached.has(u));                  // dopiero wtedy odcinamy sieć (wcześniej test ścigał się z zapisem pliku JS)
   }, null, { timeout: 30_000 });
   await context.setOffline(true);
   await page.reload();
