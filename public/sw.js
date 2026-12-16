@@ -1,6 +1,6 @@
 // Service worker: działanie offline po pierwszym wczytaniu aplikacji.
 // Strategia: sieć najpierw, a w razie braku sieci — kopia z pamięci podręcznej. Nic nie wychodzi poza własny origin.
-const CACHE = "reup-v0.5.5";
+const CACHE = "reup-v0.5.6";
 
 // Brak skipWaiting: nowa wersja czeka, aż użytkownik kliknie „Odśwież” (wiadomość skip-waiting z aplikacji).
 self.addEventListener("install", (event) => { event.waitUntil(caches.open(CACHE)); });
@@ -36,9 +36,11 @@ self.addEventListener("fetch", (event) => {
       if (fresh.ok && fresh.type === "basic") cache.put(req, fresh.clone());
       return fresh;
     } catch (err) {
-      const hit = await cache.match(req, { ignoreSearch: req.mode === "navigate" });
+      // ignoreVary: serwery (np. podgląd Vite) dodają „Vary: Origin”, a skrypty i style z atrybutem crossorigin mają inne nagłówki niż żądanie,
+      // przy którym zapisano kopię — bez tej opcji dopasowanie do pamięci podręcznej zawodzi i strona offline się nie ładuje
+      const hit = await cache.match(req, { ignoreSearch: req.mode === "navigate", ignoreVary: true });
       if (hit) return hit;
-      if (req.mode === "navigate") { const shell = await cache.match(new URL("./", self.registration.scope).href) || await cache.match(new URL("./index.html", self.registration.scope).href); if (shell) return shell; }
+      if (req.mode === "navigate") { const shell = await cache.match(new URL("./", self.registration.scope).href, { ignoreVary: true }) || await cache.match(new URL("./index.html", self.registration.scope).href, { ignoreVary: true }); if (shell) return shell; }
       throw err;
     }
   })());

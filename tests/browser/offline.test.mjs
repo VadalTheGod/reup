@@ -63,11 +63,20 @@ await step("online: wyszukiwanie (własna → Krumeto, formy odmienione)", async
 await step("zasoby aplikacji trafiły do cache", async () => {
   // SW dogrywa zasoby asynchronicznie po wiadomości od strony — czekamy do 20 s.
   const keys = await page.evaluate(async () => {
-    const list = async () => { const c = await caches.open("reup-v0.5.5"); return (await c.keys()).map((r) => new URL(r.url).pathname); };
+    const list = async () => { const c = await caches.open("reup-v0.5.6"); return (await c.keys()).map((r) => new URL(r.url).pathname); };
     for (let i = 0; i < 200; i++) { const k = await list(); if (k.includes("/dictionary/krumeto.json") && k.includes("/src/lemma.js")) return k; await new Promise((r) => setTimeout(r, 100)); }
     return list();
   });
   for (const p of ["/dictionary/krumeto.json", "/dictionary/own.json", "/src/dictionary.js", "/src/lemma.js"]) assert.ok(keys.includes(p), `brak w cache: ${p} (jest: ${keys})`);
+  // ten sam warunek „wszystko w cache” co w teście e2e (tests/e2e/app.spec.mjs): strona, own.json oraz każdy skrypt i arkusz stylów, które strona załadowała
+  const all = await page.evaluate(async () => {
+    const name = (await caches.keys()).find((k) => k.startsWith("reup-"));
+    const cached = new Set((await (await caches.open(name)).keys()).map((r) => r.url));
+    const need = [new URL("./", document.baseURI).href, new URL("dictionary/own.json", document.baseURI).href,
+      ...[...document.querySelectorAll('script[src], link[rel="stylesheet"]')].map((e) => e.src || e.href)];
+    return { ok: need.every((u) => cached.has(u)), missing: need.filter((u) => !cached.has(u)) };
+  });
+  assert.equal(all.ok, true, `brak w cache: ${all.missing.join(", ")}`);
 });
 
 await step("aktualizacja: nowa wersja czeka, aplikacja zgłasza „Dostępna nowa wersja”, a po zatwierdzeniu się przeładowuje", async () => {

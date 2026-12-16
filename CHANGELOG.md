@@ -1,7 +1,13 @@
 # Zmiany
 
+## 0.5.6
+- **Naprawa: aplikacja nie ładowała się offline, gdy serwer wysyłał `Vary: Origin`** (tak robi serwer podglądu Vite, który uruchamia testy e2e na GitHubie; część hostów robi podobnie). Zasoby z atrybutem `crossorigin` (skrypt i style aplikacji) trafiały do pamięci podręcznej, ale `cache.match` nie dopasowywał ich do żądania strony, więc po przeładowaniu bez sieci widać było sam szkielet HTML i pustą bibliotekę. Service Worker dopasowuje teraz z opcją `ignoreVary`.
+- Wykryte dzięki pierwszemu przebiegowi testów e2e na prawdziwych bibliotekach (raport z GitHub Actions); odtworzone doświadczalnie w Chromium. Nowy test regresyjny `sw-vary.test.mjs` (4 warianty nagłówka `Vary`; ze starym Service Workerem padają dwa z nich).
+- Test e2e „offline” czeka na zapis każdego skryptu i stylu strony w pamięci podręcznej (wcześniejszy wyścig w teście).
+
 ## 0.5.5
 - **Słownik: fałszywe „formy” z danych Wiktionary.** Prawdziwa tabela form wiązała np. `news` jako liczbę mnogą przymiotnika `new`, więc przy `news` pokazywały się dwa odczyty (wiadomości i „nowy”). Odczyty z danych o formach przechodzą teraz kontrolę **zgodności z częścią mowy hasła** (liczba mnoga wymaga rzeczownika, czas przeszły i -ing czasownika, stopnie przymiotnika lub przysłówka), tak jak wcześniej odczyty z reguł. Dodatkowo mała lista znanych błędnych par (`news>new`). Działa bez przebudowy słownika.
+- Test e2e „offline” (GitHub Actions): czeka teraz, aż w pamięci podręcznej będzie **każdy skrypt i arkusz stylów strony**, a nie tylko `own.json` (wcześniej odcinał sieć, zanim Service Worker zapisał plik JS aplikacji). To był wyścig w teście, nie błąd aplikacji.
 - Test „prawdziwe Krumeto” wykrył to na danych użytkownika; nowe testy: `forms.test.mjs` (kontrola części mowy, lista błędnych form).
 
 ## 0.5.4

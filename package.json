@@ -1,6 +1,6 @@
 {
   "name": "reup",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "private": true,
   "type": "module",
   "engines": {
@@ -13,7 +13,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "node --test \"tests/unit/*.test.mjs\"",
-    "test:browser": "node tests/browser/pwa.test.mjs && node tests/browser/offline.test.mjs && node tests/browser/smoke.test.mjs && node tests/browser/mobile.test.mjs && node tests/browser/reader-ui.test.mjs && node tests/browser/gate.test.mjs && node tests/browser/safety.test.mjs",
+    "test:browser": "node tests/browser/pwa.test.mjs && node tests/browser/offline.test.mjs && node tests/browser/sw-vary.test.mjs && node tests/browser/smoke.test.mjs && node tests/browser/mobile.test.mjs && node tests/browser/reader-ui.test.mjs && node tests/browser/gate.test.mjs && node tests/browser/safety.test.mjs",
     "test:e2e": "playwright test --config tests/e2e/playwright.config.mjs",
     "inspect-dictionary": "node scripts/inspect-dictionary.mjs",
     "setup": "node --no-warnings scripts/setup.mjs",
