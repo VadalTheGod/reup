@@ -40,10 +40,12 @@ export function updateChapter(location) {
 export async function jumpToPercent(percent) {
   if (!S.bookObject || !S.rendition) return;
   try {
-    if (S.bookObject.locations?.length?.()) await S.rendition.display(S.bookObject.locations.cfiFromPercentage(percent / 100));
-    else {                                           // lokalizacje jeszcze się liczą — skok do początku odpowiedniej sekcji
-      const n = S.bookObject.spine?.length || 1;
-      const item = S.bookObject.spine.get(Math.min(n - 1, Math.floor((percent / 100) * n)));
+    const locations = S.bookObject.locations?.length?.() || 0, sections = S.bookObject.spine?.length || 1;
+    // Lokalizacje epub.js (po ok. 1600 znaków) przydają się tylko wtedy, gdy są drobniejsze niż rozdziały. Gdy jeszcze się liczą albo
+    // jest ich mniej niż sekcji (bardzo krótka książka: np. jedna lokalizacja = „początek”), skaczemy do początku odpowiedniej sekcji.
+    if (locations > sections) await S.rendition.display(S.bookObject.locations.cfiFromPercentage(percent / 100));
+    else {
+      const item = S.bookObject.spine.get(Math.min(sections - 1, Math.floor((percent / 100) * sections)));
       await S.rendition.display(item?.href);
     }
   } catch (e) { console.warn(e); toast("Nie udało się przejść do tego miejsca.", true); }

@@ -1,5 +1,10 @@
 # Zmiany
 
+## 0.5.7
+- **Naprawa: suwak postępu przy 100% mógł przenieść na początek książki.** `epub.js` dzieli książkę na „lokalizacje” (ok. 1600 znaków) i dla 100% zwraca początek ostatniej; w bardzo krótkiej książce jest tylko jedna lokalizacja, więc skok lądował na początku. Lokalizacji używamy teraz tylko wtedy, gdy jest ich **więcej niż sekcji**; inaczej skok idzie do początku odpowiedniej sekcji (rezerwa, której dotąd używaliśmy tylko, dopóki lokalizacje się liczyły).
+- Wykryte przez test e2e na prawdziwym `epub.js` (wynik zależał od tego, czy lokalizacje zdążyły się policzyć, więc test raz przechodził, raz padał). Nowe testy: obie ścieżki skoku (atrapa `epubjs` ma sterowaną liczbę lokalizacji).
+- Potwierdzone w tym samym raporcie: poprawka Service Workera z 0.5.6 działa — test offline na prawdziwych bibliotekach przechodzi.
+
 ## 0.5.6
 - **Naprawa: aplikacja nie ładowała się offline, gdy serwer wysyłał `Vary: Origin`** (tak robi serwer podglądu Vite, który uruchamia testy e2e na GitHubie; część hostów robi podobnie). Zasoby z atrybutem `crossorigin` (skrypt i style aplikacji) trafiały do pamięci podręcznej, ale `cache.match` nie dopasowywał ich do żądania strony, więc po przeładowaniu bez sieci widać było sam szkielet HTML i pustą bibliotekę. Service Worker dopasowuje teraz z opcją `ignoreVary`.
 - Wykryte dzięki pierwszemu przebiegowi testów e2e na prawdziwych bibliotekach (raport z GitHub Actions); odtworzone doświadczalnie w Chromium. Nowy test regresyjny `sw-vary.test.mjs` (4 warianty nagłówka `Vary`; ze starym Service Workerem padają dwa z nich).

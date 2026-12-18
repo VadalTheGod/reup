@@ -18,7 +18,7 @@ export default function ePub(data) {
       spineItems: hrefs.slice(0, chapters.length).map((h, i) => ({ href: "OEBPS/" + h, index: i }))
     },
     loaded: { metadata: Promise.resolve({ title, creator }), navigation: Promise.resolve({ toc }) },
-    locations: { length: () => 0, generate: async () => {}, save: () => "[]", load() {}, percentageFromCfi: () => 0, cfiFromPercentage: () => "cfi-0" },
+    locations: { length: () => window.__locLen || 0, generate: async () => {}, save: () => "[]", load() {}, percentageFromCfi: () => 0, cfiFromPercentage: () => "cfi-1" },   // __locLen steruje „liczbą lokalizacji”; cfi-1 = rozdział 2 (odróżnia ścieżkę lokalizacji od ścieżki po rozdziałach)
     destroy() {},
     coverUrl: async () => (text.includes("cover-image") ? COVER : null),
     renderTo(id) {

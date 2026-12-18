@@ -63,7 +63,7 @@ await step("online: wyszukiwanie (własna → Krumeto, formy odmienione)", async
 await step("zasoby aplikacji trafiły do cache", async () => {
   // SW dogrywa zasoby asynchronicznie po wiadomości od strony — czekamy do 20 s.
   const keys = await page.evaluate(async () => {
-    const list = async () => { const c = await caches.open("reup-v0.5.6"); return (await c.keys()).map((r) => new URL(r.url).pathname); };
+    const list = async () => { const c = await caches.open("reup-v0.5.7"); return (await c.keys()).map((r) => new URL(r.url).pathname); };
     for (let i = 0; i < 200; i++) { const k = await list(); if (k.includes("/dictionary/krumeto.json") && k.includes("/src/lemma.js")) return k; await new Promise((r) => setTimeout(r, 100)); }
     return list();
   });

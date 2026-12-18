@@ -1,6 +1,6 @@
 // Service worker: działanie offline po pierwszym wczytaniu aplikacji.
 // Strategia: sieć najpierw, a w razie braku sieci — kopia z pamięci podręcznej. Nic nie wychodzi poza własny origin.
-const CACHE = "reup-v0.5.6";
+const CACHE = "reup-v0.5.7";
 
 // Brak skipWaiting: nowa wersja czeka, aż użytkownik kliknie „Odśwież” (wiadomość skip-waiting z aplikacji).
 self.addEventListener("install", (event) => { event.waitUntil(caches.open(CACHE)); });

@@ -140,6 +140,21 @@ await step("suwak postępu: przeciągnięcie pokazuje procent, puszczenie przeno
   await slider.evaluate((el) => { el.value = "0"; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); });
   await frame(page).locator("h1", { hasText: "Chapter One" }).waitFor();
 });
+await step("suwak: lokalizacji mniej niż rozdziałów (krótka książka) → skok po rozdziałach, a nie do „początku jedynej lokalizacji”", async () => {
+  await page.evaluate(() => { window.__locLen = 1; });                                      // jak w e2e na prawdziwym epub.js: jedna lokalizacja = początek książki
+  const slider = page.locator("#progress-slider");
+  await slider.evaluate((el) => { el.value = "100"; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); });
+  await frame(page).locator("h1", { hasText: "Chapter Three" }).waitFor();
+});
+await step("suwak: lokalizacje drobniejsze niż rozdziały → skok z lokalizacji (cfiFromPercentage)", async () => {
+  await page.evaluate(() => { window.__locLen = 50; });
+  const slider = page.locator("#progress-slider");
+  await slider.evaluate((el) => { el.value = "100"; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); });
+  await frame(page).locator("h1", { hasText: "Chapter Two" }).waitFor();                    // atrapa zwraca „cfi-1”
+  await page.evaluate(() => { window.__locLen = 0; });
+  await slider.evaluate((el) => { el.value = "0"; el.dispatchEvent(new Event("input", { bubbles: true })); el.dispatchEvent(new Event("change", { bubbles: true })); });
+  await frame(page).locator("h1", { hasText: "Chapter One" }).waitFor();
+});
 await step("ekran nie gaśnie: blokada przy czytaniu, ponowna po powrocie na kartę, zwolnienie po wyjściu", async () => {
   assert.equal(await page.evaluate(() => window.__wake.req), 1, "jedno żądanie po otwarciu książki");
   assert.ok(await page.evaluate(() => !!window.__wake.current));
