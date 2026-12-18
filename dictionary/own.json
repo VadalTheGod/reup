@@ -1,0 +1,13745 @@
+{
+ "format": "czytnik-own-translations",
+ "version": 1,
+ "direction": "en-pl",
+ "name": "Baza własna — przykłady",
+ "note": "Przykładowe hasła i zdania napisane na potrzeby projektu Czytnik EPUB v0.2. Możesz swobodnie dopisywać własne wpisy w tym pliku. Licencja tych danych: do ustalenia przez autora projektu.",
+ "entries": [
+  {
+   "word": "book",
+   "translations": [
+    "książka",
+    "rezerwować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "She left her book on the train.",
+     "pl": "Zostawiła książkę w pociągu."
+    },
+    {
+     "en": "We booked a table for eight o'clock.",
+     "pl": "Zarezerwowaliśmy stolik na ósmą."
+    }
+   ]
+  },
+  {
+   "word": "chapter",
+   "translations": [
+    "rozdział"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "I stopped reading at the end of chapter three.",
+     "pl": "Przestałem czytać na końcu trzeciego rozdziału."
+    }
+   ]
+  },
+  {
+   "word": "page",
+   "translations": [
+    "strona",
+    "kartka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "Turn to page twelve.",
+     "pl": "Przejdź do strony dwunastej."
+    }
+   ]
+  },
+  {
+   "word": "word",
+   "translations": [
+    "słowo"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "I don't know this word.",
+     "pl": "Nie znam tego słowa."
+    }
+   ]
+  },
+  {
+   "word": "story",
+   "translations": [
+    "opowieść",
+    "historia",
+    "opowiadanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "He told us a strange story.",
+     "pl": "Opowiedział nam dziwną historię."
+    }
+   ]
+  },
+  {
+   "word": "enter",
+   "translations": [
+    "wejść",
+    "wchodzić",
+    "wpisać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Please enter your name.",
+     "pl": "Proszę wpisać swoje imię."
+    },
+    {
+     "en": "She entered the room quietly.",
+     "pl": "Cicho weszła do pokoju."
+    }
+   ]
+  },
+  {
+   "word": "run",
+   "translations": [
+    "biegać",
+    "biec",
+    "prowadzić (firmę)",
+    "działać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "He runs every morning.",
+     "pl": "Biega każdego ranka."
+    },
+    {
+     "en": "She runs a small bakery.",
+     "pl": "Prowadzi małą piekarnię."
+    }
+   ]
+  },
+  {
+   "word": "light",
+   "translations": [
+    "światło",
+    "lekki",
+    "jasny"
+   ],
+   "pos": [
+    "noun",
+    "adj"
+   ],
+   "examples": [
+    {
+     "en": "Turn on the light.",
+     "pl": "Włącz światło."
+    },
+    {
+     "en": "The bag was surprisingly light.",
+     "pl": "Torba była zaskakująco lekka."
+    }
+   ]
+  },
+  {
+   "word": "bank",
+   "translations": [
+    "bank",
+    "brzeg (rzeki)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "We sat on the bank of the river.",
+     "pl": "Siedzieliśmy na brzegu rzeki."
+    },
+    {
+     "en": "The bank opens at nine.",
+     "pl": "Bank otwiera się o dziewiątej."
+    }
+   ]
+  },
+  {
+   "word": "watch",
+   "translations": [
+    "oglądać",
+    "obserwować",
+    "zegarek"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "They watched the stars all night.",
+     "pl": "Obserwowali gwiazdy całą noc."
+    },
+    {
+     "en": "His watch was five minutes slow.",
+     "pl": "Jego zegarek spóźniał się o pięć minut."
+    }
+   ]
+  },
+  {
+   "word": "set",
+   "translations": [
+    "ustawić",
+    "zestaw",
+    "położyć"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "She set the cup on the table.",
+     "pl": "Postawiła filiżankę na stole."
+    }
+   ]
+  },
+  {
+   "word": "quiet",
+   "translations": [
+    "cichy",
+    "spokojny",
+    "cisza"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "It was a quiet evening.",
+     "pl": "To był spokojny wieczór."
+    }
+   ]
+  },
+  {
+   "word": "remember",
+   "translations": [
+    "pamiętać",
+    "przypominać sobie"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "I remember this street.",
+     "pl": "Pamiętam tę ulicę."
+    }
+   ]
+  },
+  {
+   "word": "forget",
+   "translations": [
+    "zapomnieć",
+    "zapominać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Don't forget your keys.",
+     "pl": "Nie zapomnij kluczy."
+    }
+   ]
+  },
+  {
+   "word": "reader",
+   "translations": [
+    "czytelnik",
+    "czytnik"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "The reader turned the page.",
+     "pl": "Czytelnik przewrócił stronę."
+    }
+   ]
+  },
+  {
+   "word": "library",
+   "translations": [
+    "biblioteka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "The library closes at six.",
+     "pl": "Biblioteka zamyka się o szóstej."
+    }
+   ]
+  },
+  {
+   "word": "window",
+   "translations": [
+    "okno"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "She looked out of the window.",
+     "pl": "Wyjrzała przez okno."
+    }
+   ]
+  },
+  {
+   "word": "door",
+   "translations": [
+    "drzwi"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "Someone knocked on the door.",
+     "pl": "Ktoś zapukał do drzwi."
+    }
+   ]
+  },
+  {
+   "word": "night",
+   "translations": [
+    "noc",
+    "wieczór"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "It rained all night.",
+     "pl": "Padało całą noc."
+    }
+   ]
+  },
+  {
+   "word": "morning",
+   "translations": [
+    "rano",
+    "poranek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "Good morning!",
+     "pl": "Dzień dobry!"
+    }
+   ]
+  },
+  {
+   "word": "walk",
+   "translations": [
+    "chodzić",
+    "iść",
+    "spacer"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "We walked along the beach.",
+     "pl": "Szliśmy wzdłuż plaży."
+    }
+   ]
+  },
+  {
+   "word": "water",
+   "translations": [
+    "woda",
+    "podlewać"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Could I have a glass of water?",
+     "pl": "Czy mogę prosić szklankę wody?"
+    }
+   ]
+  },
+  {
+   "word": "friend",
+   "translations": [
+    "przyjaciel",
+    "przyjaciółka",
+    "kolega"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "She is my oldest friend.",
+     "pl": "Jest moją najstarszą przyjaciółką."
+    }
+   ]
+  },
+  {
+   "word": "know",
+   "translations": [
+    "wiedzieć",
+    "znać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "I know him from school.",
+     "pl": "Znam go ze szkoły."
+    }
+   ]
+  },
+  {
+   "word": "think",
+   "translations": [
+    "myśleć",
+    "sądzić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "I think you are right.",
+     "pl": "Myślę, że masz rację."
+    }
+   ]
+  },
+  {
+   "word": "say",
+   "translations": [
+    "mówić",
+    "powiedzieć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "What did he say?",
+     "pl": "Co powiedział?"
+    }
+   ]
+  },
+  {
+   "word": "tell",
+   "translations": [
+    "powiedzieć",
+    "opowiedzieć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Tell me what happened.",
+     "pl": "Powiedz mi, co się stało."
+    }
+   ]
+  },
+  {
+   "word": "see",
+   "translations": [
+    "widzieć",
+    "zobaczyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Can you see the lighthouse?",
+     "pl": "Widzisz latarnię morską?"
+    }
+   ]
+  },
+  {
+   "word": "go",
+   "translations": [
+    "iść",
+    "jechać",
+    "chodzić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "We go to the lake every summer.",
+     "pl": "Co lato jeździmy nad jezioro."
+    }
+   ]
+  },
+  {
+   "word": "come",
+   "translations": [
+    "przychodzić",
+    "przyjść"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Come and sit with us.",
+     "pl": "Chodź, usiądź z nami."
+    }
+   ]
+  },
+  {
+   "word": "make",
+   "translations": [
+    "robić",
+    "zrobić",
+    "tworzyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "She makes excellent soup.",
+     "pl": "Robi wyśmienitą zupę."
+    }
+   ]
+  },
+  {
+   "word": "take",
+   "translations": [
+    "brać",
+    "zabrać",
+    "wziąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "Take an umbrella with you.",
+     "pl": "Weź ze sobą parasol."
+    }
+   ]
+  },
+  {
+   "word": "give",
+   "translations": [
+    "dawać",
+    "dać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "He gave her a small box.",
+     "pl": "Dał jej małe pudełko."
+    }
+   ]
+  },
+  {
+   "word": "find",
+   "translations": [
+    "znajdować",
+    "znaleźć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "I can't find my glasses.",
+     "pl": "Nie mogę znaleźć okularów."
+    }
+   ]
+  },
+  {
+   "word": "child",
+   "translations": [
+    "dziecko"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "The child was asleep.",
+     "pl": "Dziecko spało."
+    }
+   ]
+  },
+  {
+   "word": "man",
+   "translations": [
+    "mężczyzna",
+    "człowiek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "An old man stood at the gate.",
+     "pl": "Przy bramie stał starszy mężczyzna."
+    }
+   ]
+  },
+  {
+   "word": "woman",
+   "translations": [
+    "kobieta"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "The woman smiled.",
+     "pl": "Kobieta się uśmiechnęła."
+    }
+   ]
+  },
+  {
+   "word": "house",
+   "translations": [
+    "dom"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "Their house is on the hill.",
+     "pl": "Ich dom stoi na wzgórzu."
+    }
+   ]
+  },
+  {
+   "word": "city",
+   "translations": [
+    "miasto"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "It is a busy city.",
+     "pl": "To ruchliwe miasto."
+    }
+   ]
+  },
+  {
+   "word": "small",
+   "translations": [
+    "mały",
+    "niewielki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "examples": [
+    {
+     "en": "A small bird landed on the fence.",
+     "pl": "Na płocie usiadł mały ptak."
+    }
+   ]
+  },
+  {
+   "word": "big",
+   "translations": [
+    "duży",
+    "wielki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "examples": [
+    {
+     "en": "That's a big mistake.",
+     "pl": "To duży błąd."
+    }
+   ]
+  },
+  {
+   "word": "old",
+   "translations": [
+    "stary"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "examples": [
+    {
+     "en": "The old bridge is closed.",
+     "pl": "Stary most jest zamknięty."
+    }
+   ]
+  },
+  {
+   "word": "happy",
+   "translations": [
+    "szczęśliwy",
+    "zadowolony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "examples": [
+    {
+     "en": "She looked happy.",
+     "pl": "Wyglądała na szczęśliwą."
+    }
+   ]
+  },
+  {
+   "word": "dark",
+   "translations": [
+    "ciemny",
+    "ciemność"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "examples": [
+    {
+     "en": "It was already dark outside.",
+     "pl": "Na zewnątrz było już ciemno."
+    }
+   ]
+  },
+  {
+   "word": "suddenly",
+   "translations": [
+    "nagle",
+    "raptem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "examples": [
+    {
+     "en": "Suddenly the lights went out.",
+     "pl": "Nagle światła zgasły."
+    }
+   ]
+  },
+  {
+   "word": "although",
+   "translations": [
+    "chociaż",
+    "mimo że"
+   ],
+   "pos": [
+    "conj"
+   ],
+   "examples": [
+    {
+     "en": "Although it was late, we kept talking.",
+     "pl": "Chociaż było późno, rozmawialiśmy dalej."
+    }
+   ]
+  },
+  {
+   "word": "however",
+   "translations": [
+    "jednak",
+    "niemniej"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "examples": [
+    {
+     "en": "However, nobody answered.",
+     "pl": "Jednak nikt nie odpowiedział."
+    }
+   ]
+  },
+  {
+   "word": "give up",
+   "translations": [
+    "poddać się",
+    "zrezygnować",
+    "porzucić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "He never gave up.",
+     "pl": "Nigdy się nie poddał."
+    }
+   ]
+  },
+  {
+   "word": "take care of",
+   "translations": [
+    "zajmować się",
+    "dbać o"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "She takes care of her grandmother.",
+     "pl": "Zajmuje się swoją babcią."
+    }
+   ]
+  },
+  {
+   "word": "look forward to",
+   "translations": [
+    "nie móc się doczekać",
+    "wyczekiwać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "examples": [
+    {
+     "en": "We look forward to the summer.",
+     "pl": "Nie możemy się doczekać lata."
+    }
+   ]
+  },
+  {
+   "word": "as well as",
+   "translations": [
+    "jak również",
+    "oraz"
+   ],
+   "pos": [
+    "conj"
+   ],
+   "examples": [
+    {
+     "en": "She speaks French as well as English.",
+     "pl": "Mówi po francusku, jak również po angielsku."
+    }
+   ]
+  },
+  {
+   "word": "à",
+   "translations": [
+    "(fr.) na",
+    "do",
+    "w (np. à trois = we troje)"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "a-callin",
+   "translations": [
+    "wołając (gwarowo: a-callin’ = calling)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "abase",
+   "translations": [
+    "upokorzyć",
+    "poniżyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "abasing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "abate",
+   "translations": [
+    "słabnąć",
+    "ustępować",
+    "zmniejszać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "abeyance",
+   "translations": [
+    "zawieszenie",
+    "stan uśpienia (in abeyance = w zawieszeniu)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "abide",
+   "translations": [
+    "przestrzegać",
+    "znosić",
+    "trwać",
+    "mieszkać (archaicznie)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "abit",
+   "translations": [
+    "nawyk (gwarowo: ’abit = habit)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "accordance",
+   "translations": [
+    "zgodność (in accordance with = zgodnie z)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "accusingly",
+   "translations": [
+    "oskarżycielsko",
+    "z oskarżeniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "achingly",
+   "translations": [
+    "boleśnie",
+    "z bólem",
+    "tęsknie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "acquisitive",
+   "translations": [
+    "zachłanny",
+    "chciwy",
+    "skory do zdobywania"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "admiringly",
+   "translations": [
+    "z podziwem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "adn't",
+   "translations": [
+    "nie miał (gwarowo: ’adn’t = hadn’t)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "adream",
+   "translations": [
+    "śniący",
+    "pogrążony we śnie",
+    "marzycielsko"
+   ],
+   "pos": [
+    "adj",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "adventuresome",
+   "translations": [
+    "żądny przygód",
+    "odważny",
+    "przygodowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "afield",
+   "translations": [
+    "daleko",
+    "w dal",
+    "poza domem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aggrieved",
+   "translations": [
+    "pokrzywdzony",
+    "urażony",
+    "rozżalony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aggrievedly",
+   "translations": [
+    "z żalem",
+    "z urazą"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aghast",
+   "translations": [
+    "przerażony",
+    "osłupiały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aglow",
+   "translations": [
+    "rozjarzony",
+    "rozpromieniony",
+    "płonący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "agonizing",
+   "translations": [
+    "dręczący",
+    "bolesny",
+    "męczący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ail",
+   "translations": [
+    "dolegać",
+    "chorować",
+    "męczyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "ailed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "airily",
+   "translations": [
+    "lekko",
+    "beztrosko",
+    "swobodnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "alf",
+   "translations": [
+    "połowa (gwarowo: ’alf = half)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "alike",
+   "translations": [
+    "podobnie",
+    "jednakowo",
+    "podobny"
+   ],
+   "pos": [
+    "adv",
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "all-embracing",
+   "translations": [
+    "wszechogarniający",
+    "obejmujący wszystko"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "allowance",
+   "translations": [
+    "dodatek",
+    "kieszonkowe",
+    "przydział",
+    "tolerancja"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "allowances",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "aloud",
+   "translations": [
+    "na głos",
+    "głośno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "altar-like",
+   "translations": [
+    "przypominający ołtarz"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "antimacassar",
+   "translations": [
+    "serwetka na oparcie fotela",
+    "pokrowiec na zagłówek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "antimacassars",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "anxious",
+   "translations": [
+    "niespokojny",
+    "zaniepokojony",
+    "zatroskany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "anxiously",
+   "translations": [
+    "niespokojnie",
+    "z niepokojem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "anybody",
+   "translations": [
+    "ktokolwiek",
+    "ktoś"
+   ],
+   "pos": [
+    "pron"
+   ],
+   "auto": true
+  },
+  {
+   "word": "anymore",
+   "translations": [
+    "już (w przeczeniach: nie … już)",
+    "od teraz"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "appealingly",
+   "translations": [
+    "błagalnie",
+    "urzekająco",
+    "prosząco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "appropriation",
+   "translations": [
+    "przywłaszczenie",
+    "przyznanie środków",
+    "przeznaczenie funduszy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aren't",
+   "translations": [
+    "nie są",
+    "nie jesteś",
+    "nie jesteście"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "arid",
+   "translations": [
+    "suchy",
+    "jałowy",
+    "wyschnięty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aridly",
+   "translations": [
+    "sucho",
+    "jałowo",
+    "chłodno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "arise",
+   "translations": [
+    "powstać",
+    "pojawić się",
+    "wynikać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "arose",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "artless",
+   "translations": [
+    "bezpretensjonalny",
+    "naiwny",
+    "prostoduszny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "as-is",
+   "translations": [
+    "w stanie, w jakim jest",
+    "„tak jak jest”"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ascent",
+   "translations": [
+    "wspinaczka",
+    "wejście",
+    "wzniesienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ascii",
+   "translations": [
+    "ASCII (standard kodowania znaków)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "aside",
+   "translations": [
+    "na bok",
+    "osobno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "assert",
+   "translations": [
+    "twierdzić",
+    "stanowczo oświadczać",
+    "egzekwować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "asserting",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "assurance",
+   "translations": [
+    "zapewnienie",
+    "pewność siebie",
+    "ubezpieczenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "assuredly",
+   "translations": [
+    "na pewno",
+    "niewątpliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "astride",
+   "translations": [
+    "okrakiem",
+    "jak na koniu"
+   ],
+   "pos": [
+    "adv",
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "attune",
+   "translations": [
+    "dostroić",
+    "przyzwyczaić",
+    "nastroić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "attuned",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "avert",
+   "translations": [
+    "odwrócić (np. wzrok)",
+    "uniknąć",
+    "zapobiec"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "averted",
+     "code": "past"
+    },
+    {
+     "form": "averting",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "aw",
+   "translations": [
+    "och",
+    "ee (wyraz zawodu lub czułości)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "awfulness",
+   "translations": [
+    "okropność",
+    "straszność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "b-before",
+   "translations": [
+    "p-przed (jąkanie się)"
+   ],
+   "pos": [
+    "prep",
+    "conj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "back-of-beyond",
+   "translations": [
+    "koniec świata",
+    "zapadła dziura",
+    "głusza"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "baedecker",
+   "translations": [
+    "przewodnik turystyczny (od Baedeker)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ball-and-chain",
+   "translations": [
+    "kula u nogi",
+    "(przenośnie) ciężar",
+    "kajdany"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bangle",
+   "translations": [
+    "bransoletka (sztywna)",
+    "obręcz na rękę"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bankroll",
+   "translations": [
+    "fundusz",
+    "kapitał",
+    "sfinansować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bare-headed",
+   "translations": [
+    "z odkrytą głową",
+    "bez nakrycia głowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "basely",
+   "translations": [
+    "nikczemnie",
+    "podle"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "be'ind",
+   "translations": [
+    "za (gwarowo: be’ind = behind)"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bear-like",
+   "translations": [
+    "niedźwiedzi",
+    "przypominający niedźwiedzia"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bearer",
+   "translations": [
+    "tragarz",
+    "nosiciel",
+    "okaziciel",
+    "posłaniec"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "bearers",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "beatific",
+   "translations": [
+    "błogi",
+    "rozanielony",
+    "promienny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bein",
+   "translations": [
+    "będąc (gwarowo: bein’ = being)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bellow",
+   "translations": [
+    "ryczeć",
+    "ryknąć",
+    "ryk"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "bellowing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "bellowin",
+   "translations": [
+    "ryczący",
+    "ryk (gwarowo: bellowin’)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "belongings",
+   "translations": [
+    "rzeczy osobiste",
+    "dobytek",
+    "mienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bendin",
+   "translations": [
+    "pochylając się (gwarowo: bendin’ = bending)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "beneficent",
+   "translations": [
+    "dobroczynny",
+    "życzliwy",
+    "hojny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bestow",
+   "translations": [
+    "obdarzyć",
+    "użyczyć",
+    "przyznać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bestride",
+   "translations": [
+    "stanąć okrakiem",
+    "dosiąść"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "bestrode",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "betwixt",
+   "translations": [
+    "pomiędzy",
+    "między (archaicznie)"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bird-like",
+   "translations": [
+    "ptasi",
+    "przypominający ptaka"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "black-gloved",
+   "translations": [
+    "w czarnych rękawiczkach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blaze",
+   "translations": [
+    "płomień",
+    "blask",
+    "pożar",
+    "płonąć",
+    "jarzyć się"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "blazed",
+     "code": "past"
+    },
+    {
+     "form": "blazes",
+     "code": "3sg"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "bless-you-my-children",
+   "translations": [
+    "„błogosławię was, dzieci moje” (formuła duchownego)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blindingly",
+   "translations": [
+    "oślepiająco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blob",
+   "translations": [
+    "kropla",
+    "grudka",
+    "plama"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blondeness",
+   "translations": [
+    "blond",
+    "jasne włosy",
+    "jasnowłosość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blondes",
+   "translations": [
+    "blondynki"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bloomin",
+   "translations": [
+    "cholerny",
+    "przeklęty (gwarowo: bloomin’)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blot",
+   "translations": [
+    "zasłonić",
+    "pochłonąć",
+    "kleks",
+    "zatrzeć"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blowed",
+   "translations": [
+    "zdmuchnięty (w wykrzyknieniu „I’m blowed!” = niech mnie diabli!)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blub",
+   "translations": [
+    "beczeć",
+    "płakać (potocznie)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "blurriness",
+   "translations": [
+    "rozmycie",
+    "zamazanie",
+    "niewyraźność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "boastfully",
+   "translations": [
+    "chełpliwie",
+    "przechwalając się"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bonily",
+   "translations": [
+    "kościście",
+    "chudo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "booful",
+   "translations": [
+    "piękny (gwarowo/dziecięco: booful = beautiful)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "book-strewn",
+   "translations": [
+    "zasłany książkami"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "boot-toe",
+   "translations": [
+    "czubek buta"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "boot-toes",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "boylike",
+   "translations": [
+    "chłopięcy",
+    "jak chłopiec"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bracing",
+   "translations": [
+    "orzeźwiający",
+    "krzepiący",
+    "przygotowując się, napinając mięśnie (od brace)"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breakfast-tray",
+   "translations": [
+    "taca ze śniadaniem"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breaking-point",
+   "translations": [
+    "punkt krytyczny",
+    "granica wytrzymałości"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breath-taking",
+   "translations": [
+    "zapierający dech w piersiach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breathless",
+   "translations": [
+    "zdyszany",
+    "bez tchu",
+    "zapierający dech"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breathlessly",
+   "translations": [
+    "bez tchu",
+    "zdyszanie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "breathlessness",
+   "translations": [
+    "zadyszka",
+    "brak tchu"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "briar",
+   "translations": [
+    "wrzosiec drzewiasty (drewno na fajki)",
+    "fajka z wrzośca",
+    "krzew różany"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bridal",
+   "translations": [
+    "ślubny",
+    "panny młodej"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bright-eyed",
+   "translations": [
+    "o błyszczących oczach",
+    "żywy",
+    "rześki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "brighten",
+   "translations": [
+    "rozjaśnić",
+    "rozweselić się",
+    "poprawić się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "brightened",
+     "code": "past"
+    },
+    {
+     "form": "brightening",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "brink",
+   "translations": [
+    "skraj",
+    "krawędź",
+    "próg (np. śmierci)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "broach",
+   "translations": [
+    "poruszyć temat",
+    "zacząć rozmowę",
+    "rozpocząć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "broached",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "brood",
+   "translations": [
+    "rozmyślać",
+    "dumać",
+    "wysiadywać jaja",
+    "lęg"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "brooded",
+     "code": "past"
+    },
+    {
+     "form": "brooding",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "brow",
+   "translations": [
+    "czoło",
+    "brew"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "brows",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "buffs",
+   "translations": [
+    "płowe odcienie",
+    "żółtawe beże",
+    "entuzjaści"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bull-like",
+   "translations": [
+    "byczy",
+    "przypominający byka"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bull-pup",
+   "translations": [
+    "szczenię buldoga"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "bungalow",
+   "translations": [
+    "bungalow",
+    "parterowy domek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "burnt-out",
+   "translations": [
+    "spalony doszczętnie",
+    "wypalony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "by-your-leave",
+   "translations": [
+    "pozwolenie",
+    "prośba o zgodę (without a by-your-leave = bez pytania)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cafés",
+   "translations": [
+    "kawiarnie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cairn",
+   "translations": [
+    "kopiec kamieni",
+    "kamienna piramida"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "callin",
+   "translations": [
+    "wołając (gwarowo: callin’ = calling)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "camel-line",
+   "translations": [
+    "karawana wielbłądów",
+    "szereg wielbłądów"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "camel-lines",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "camp-fire",
+   "translations": [
+    "ognisko obozowe"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "canary-bird",
+   "translations": [
+    "kanarek (ptak)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "canary-birds",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "candlelight",
+   "translations": [
+    "światło świec"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "careless-like",
+   "translations": [
+    "niedbały",
+    "jakby niedbały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "carvings",
+   "translations": [
+    "rzeźby",
+    "rzeźbienia",
+    "płaskorzeźby"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "casement",
+   "translations": [
+    "okno skrzydłowe",
+    "skrzydło okienne"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "casual-seeming",
+   "translations": [
+    "pozornie niedbały",
+    "wydający się swobodny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "censure",
+   "translations": [
+    "nagana",
+    "krytyka",
+    "potępienie"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ceremoniously",
+   "translations": [
+    "uroczyście",
+    "z ceremonią"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chance-met",
+   "translations": [
+    "spotkany przypadkiem"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chaperon",
+   "translations": [
+    "przyzwoitka",
+    "towarzyszyć jako przyzwoitka"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chasten",
+   "translations": [
+    "karcić",
+    "poskramiać",
+    "uczyć pokory"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chastened",
+   "translations": [
+    "poskromiony",
+    "zawstydzony",
+    "skarcony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cheerful",
+   "translations": [
+    "wesoły",
+    "pogodny",
+    "radosny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cheerfully",
+   "translations": [
+    "wesoło",
+    "pogodnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "child-like",
+   "translations": [
+    "dziecinny",
+    "naiwny jak dziecko"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "childishness",
+   "translations": [
+    "dziecinność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chillun",
+   "translations": [
+    "dzieci (gwarowo: chillun = children)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chimerical",
+   "translations": [
+    "chimeryczny",
+    "urojony",
+    "nierealny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chintz",
+   "translations": [
+    "perkal (bawełniana tkanina we wzory)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "chintzes",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "choir-boy",
+   "translations": [
+    "chórzysta",
+    "chłopiec w chórze"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chokingly",
+   "translations": [
+    "dławiąco",
+    "z zachłyśnięciem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "chunkin",
+   "translations": [
+    "stukając",
+    "dudniąc (gwarowo: chunkin’)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clammy",
+   "translations": [
+    "lepki",
+    "wilgotny",
+    "zimny i wilgotny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clamor",
+   "translations": [
+    "wrzawa",
+    "hałas",
+    "krzyk",
+    "hałasować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clatter",
+   "translations": [
+    "stukać",
+    "brzęczeć",
+    "hałasować",
+    "stukot"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "clattered",
+     "code": "past"
+    },
+    {
+     "form": "clattering",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "clear-eyed",
+   "translations": [
+    "o jasnym spojrzeniu",
+    "trzeźwo patrzący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clemency",
+   "translations": [
+    "łaskawość",
+    "łagodność",
+    "litość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clench",
+   "translations": [
+    "zacisnąć",
+    "ścisnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "clenched",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "cleverness",
+   "translations": [
+    "spryt",
+    "zdolności",
+    "mądrość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clink",
+   "translations": [
+    "brzęknąć",
+    "dzwonić (o szkle, metalu)",
+    "brzęk"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "clinked",
+     "code": "past"
+    },
+    {
+     "form": "clinks",
+     "code": "3sg"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "close-mouthed",
+   "translations": [
+    "małomówny",
+    "zamknięty w sobie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "clothe",
+   "translations": [
+    "ubierać",
+    "odziewać",
+    "okrywać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cluckings",
+   "translations": [
+    "gdakanie",
+    "czułe, ciche odgłosy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "coax",
+   "translations": [
+    "namawiać łagodnie",
+    "przekonywać",
+    "zachęcać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "coaxed",
+     "code": "past"
+    },
+    {
+     "form": "coaxing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "cobra-like",
+   "translations": [
+    "jak kobra",
+    "przypominający kobrę"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cold-shoulder",
+   "translations": [
+    "traktować chłodno",
+    "ignorować",
+    "zlekceważyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "cold-shouldered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "comin",
+   "translations": [
+    "przychodząc (gwarowo: comin’ = coming)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "comings",
+   "translations": [
+    "przyjścia",
+    "przybycia (comings and goings = wchodzenie i wychodzenie)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "commend",
+   "translations": [
+    "pochwalić",
+    "polecić",
+    "powierzyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "commended",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "comply",
+   "translations": [
+    "stosować się",
+    "spełniać wymagania",
+    "podporządkować się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "complying",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "comradeship",
+   "translations": [
+    "koleżeństwo",
+    "braterstwo"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "conceive",
+   "translations": [
+    "pojąć",
+    "wyobrazić sobie",
+    "począć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "conceived",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "conclude",
+   "translations": [
+    "zakończyć",
+    "wywnioskować",
+    "dojść do wniosku"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "concluded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "confide",
+   "translations": [
+    "zwierzyć się",
+    "powierzyć (sekret)",
+    "zaufać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "confided",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "confound",
+   "translations": [
+    "zbić z tropu",
+    "pomieszać",
+    "(przekleństwo) niech to diabli"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "confront",
+   "translations": [
+    "stawić czoło",
+    "skonfrontować",
+    "zmierzyć się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "confronted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "consequential",
+   "translations": [
+    "wynikający",
+    "istotny",
+    "pośredni (o szkodach)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "considerate",
+   "translations": [
+    "uprzejmy",
+    "troskliwy",
+    "liczący się z innymi"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "contemplate",
+   "translations": [
+    "rozważać",
+    "rozmyślać",
+    "kontemplować",
+    "patrzeć w zamyśleniu"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "contemplated",
+     "code": "past"
+    },
+    {
+     "form": "contemplating",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "contentedly",
+   "translations": [
+    "z zadowoleniem",
+    "spokojnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "contrite",
+   "translations": [
+    "skruszony",
+    "pokutujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "convulsive",
+   "translations": [
+    "konwulsyjny",
+    "spazmatyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "convulsively",
+   "translations": [
+    "konwulsyjnie",
+    "spazmatycznie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cool-headed",
+   "translations": [
+    "opanowany",
+    "zimnokrwisty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "coolness",
+   "translations": [
+    "chłód",
+    "spokój",
+    "chłodne przyjęcie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cot",
+   "translations": [
+    "łóżeczko",
+    "polowe łóżko",
+    "leżanka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "couldn't",
+   "translations": [
+    "nie mógł",
+    "nie mogła",
+    "nie potrafił"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cram",
+   "translations": [
+    "wypchać",
+    "wciskać",
+    "wkuwać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "crammed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "creeds",
+   "translations": [
+    "wyznania",
+    "credo",
+    "przekonania"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "creep",
+   "translations": [
+    "skradać się",
+    "pełzać",
+    "czołgać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "crept",
+     "code": "past"
+    },
+    {
+     "form": "creeping",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "crinkle",
+   "translations": [
+    "zmarszczka",
+    "pomarszczyć",
+    "szeleścić"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "crinkles",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "crisp",
+   "translations": [
+    "chrupki",
+    "rześki",
+    "zwięzły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "crisply",
+   "translations": [
+    "rzeczowo",
+    "ostro",
+    "zwięźle"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "crook",
+   "translations": [
+    "zgiąć",
+    "pokrzywić",
+    "oszust",
+    "zgięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "crooking",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "cropper",
+   "translations": [
+    "upadek",
+    "kraksa",
+    "klęska (come a cropper = zaliczyć wpadkę)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cross-current",
+   "translations": [
+    "przeciwprąd",
+    "sprzeczny wpływ"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "cross-currents",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "cross-examination",
+   "translations": [
+    "przesłuchanie krzyżowe",
+    "wypytywanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "crossly",
+   "translations": [
+    "gniewnie",
+    "opryskliwie",
+    "ze złością"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "cubit",
+   "translations": [
+    "łokieć (dawna miara długości)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "cubits",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "curly-headed",
+   "translations": [
+    "kędzierzawy",
+    "z kręconymi włosami"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "customary",
+   "translations": [
+    "zwyczajowy",
+    "przyjęty",
+    "obyczajowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "d'ya",
+   "translations": [
+    "czy ty (gwarowo: d’ya = do you)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "damnable",
+   "translations": [
+    "przeklęty",
+    "wstrętny",
+    "godny potępienia"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dancing-girl",
+   "translations": [
+    "tancerka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dangle",
+   "translations": [
+    "dyndać",
+    "zwisać",
+    "kołysać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "dangling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "daresay",
+   "translations": [
+    "śmiem twierdzić",
+    "przypuszczam"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "data",
+   "translations": [
+    "dane",
+    "informacje"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "daylight",
+   "translations": [
+    "światło dzienne",
+    "dzień",
+    "świt"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dazzle",
+   "translations": [
+    "oślepiać",
+    "olśniewać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "dazzled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dazzling",
+   "translations": [
+    "olśniewający",
+    "oślepiający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dazzlingly",
+   "translations": [
+    "olśniewająco",
+    "oślepiająco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dealings",
+   "translations": [
+    "stosunki",
+    "interesy",
+    "kontakty"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "death-rattle",
+   "translations": [
+    "rzężenie agonalne",
+    "charkot śmierci"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "débris",
+   "translations": [
+    "szczątki",
+    "gruz",
+    "odłamki"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "deductible",
+   "translations": [
+    "podlegający odliczeniu",
+    "odliczalny (od podatku)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "deferential",
+   "translations": [
+    "pełen szacunku",
+    "uległy",
+    "uniżony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "deftness",
+   "translations": [
+    "zręczność",
+    "sprawność",
+    "wprawa"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "delirious",
+   "translations": [
+    "majaczący",
+    "w malignie",
+    "oszalały z radości"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "deliriously",
+   "translations": [
+    "w malignie",
+    "szaleńczo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "denyin",
+   "translations": [
+    "zaprzeczając (gwarowo: denyin’ = denying)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "derive",
+   "translations": [
+    "czerpać",
+    "wywodzić się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "deriving",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "desirability",
+   "translations": [
+    "atrakcyjność",
+    "pożądanie",
+    "zalety"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "desolate",
+   "translations": [
+    "opuszczony",
+    "bezludny",
+    "zrozpaczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "desolation",
+   "translations": [
+    "pustka",
+    "spustoszenie",
+    "osamotnienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "desperation",
+   "translations": [
+    "desperacja",
+    "rozpacz",
+    "determinacja"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "despondent",
+   "translations": [
+    "przygnębiony",
+    "zrezygnowany",
+    "zniechęcony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "destiny",
+   "translations": [
+    "przeznaczenie",
+    "los",
+    "fatum"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "detach",
+   "translations": [
+    "odłączyć",
+    "oderwać",
+    "wyodrębnić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "detached",
+   "translations": [
+    "obojętny",
+    "zdystansowany",
+    "oddzielony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "detachment",
+   "translations": [
+    "oddział (wojskowy)",
+    "obojętność",
+    "dystans"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "devil-stone",
+   "translations": [
+    "skaliste, trudne podłoże (dosł. kamień diabła)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "devil-stones",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "devious",
+   "translations": [
+    "kręty",
+    "podstępny",
+    "zawiły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "devise",
+   "translations": [
+    "obmyślić",
+    "wymyślić",
+    "opracować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "devising",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "devotedly",
+   "translations": [
+    "z oddaniem",
+    "gorliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "didn't",
+   "translations": [
+    "nie (czas przeszły)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "diffidently",
+   "translations": [
+    "nieśmiało",
+    "z wahaniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "diminish",
+   "translations": [
+    "zmniejszać",
+    "słabnąć",
+    "maleć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "diminishing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dining-room",
+   "translations": [
+    "jadalnia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "disclaim",
+   "translations": [
+    "zaprzeczyć",
+    "wyrzec się",
+    "odżegnać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "disclaimed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "disconcert",
+   "translations": [
+    "speszyć",
+    "zbić z tropu",
+    "zakłopotać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "disconcerted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "disconcertingly",
+   "translations": [
+    "w sposób zbijający z tropu",
+    "zaskakująco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "disconsolate",
+   "translations": [
+    "niepocieszony",
+    "zrozpaczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "disconsolately",
+   "translations": [
+    "niepocieszony",
+    "ze smutkiem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "disjointed",
+   "translations": [
+    "rozdzielony",
+    "chaotyczny",
+    "niespójny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dispatch",
+   "translations": [
+    "wysłać",
+    "odesłać",
+    "depesza",
+    "szybka rozprawa"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "dispatched",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dispense",
+   "translations": [
+    "rozdzielać",
+    "wydawać",
+    "obejść się (dispense with = obejść się bez)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dissension",
+   "translations": [
+    "niezgoda",
+    "spory",
+    "waśnie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dissipated-looking",
+   "translations": [
+    "wyglądający na zdegenerowanego",
+    "zniszczony rozpustą"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "distant",
+   "translations": [
+    "odległy",
+    "daleki",
+    "chłodny (w stosunkach)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "distant-eyed",
+   "translations": [
+    "o nieobecnym spojrzeniu",
+    "patrzący w dal"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "distinct",
+   "translations": [
+    "wyraźny",
+    "odrębny",
+    "odmienny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "distinctly",
+   "translations": [
+    "wyraźnie",
+    "zdecydowanie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "diviner",
+   "translations": [
+    "różdżkarz",
+    "wróżbita"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "diviner's",
+     "code": ""
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dodging",
+   "translations": [
+    "unikając",
+    "omijając zwinnie",
+    "biegnąc zygzakiem (od dodge)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "doesn't",
+   "translations": [
+    "nie (3. os. l. poj.)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dog-tired",
+   "translations": [
+    "skonany",
+    "zmęczony jak pies"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "doggish",
+   "translations": [
+    "psi",
+    "jak pies"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "doubtfully",
+   "translations": [
+    "z powątpiewaniem",
+    "niepewnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "downcast",
+   "translations": [
+    "przygnębiony",
+    "spuszczony (o oczach)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "drawing-room",
+   "translations": [
+    "salon",
+    "pokój gościnny"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "drawing-rooms",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dreadful",
+   "translations": [
+    "straszny",
+    "okropny",
+    "przerażający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dreamily",
+   "translations": [
+    "marzycielsko",
+    "w zamyśleniu",
+    "rozmarzony"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dreamless",
+   "translations": [
+    "bez snów"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "drearily",
+   "translations": [
+    "ponuro",
+    "nudno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dreary",
+   "translations": [
+    "ponury",
+    "nudny",
+    "posępny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dretful",
+   "translations": [
+    "straszny (gwarowo: dretful = dreadful)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "droop",
+   "translations": [
+    "opadać",
+    "zwisać",
+    "chylić się",
+    "więdnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "drooped",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "dully",
+   "translations": [
+    "tępo",
+    "nudno",
+    "matowo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "dwellin",
+   "translations": [
+    "rozwodząc się",
+    "mieszkając (gwarowo: dwellin’ = dwelling)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eager-eyed",
+   "translations": [
+    "z błyskiem w oczach",
+    "chciwie patrzący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eard",
+   "translations": [
+    "słyszany (gwarowo: ’eard = heard)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "earnest",
+   "translations": [
+    "poważny",
+    "szczery",
+    "gorliwy"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "earnestly",
+   "translations": [
+    "poważnie",
+    "gorliwie",
+    "z przekonaniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "earnestness",
+   "translations": [
+    "powaga",
+    "gorliwość",
+    "szczerość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ebooks",
+   "translations": [
+    "e-booki",
+    "książki elektroniczne"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eed",
+   "translations": [
+    "zważać (gwarowo: ’eed = heed)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eerie",
+   "translations": [
+    "niesamowity",
+    "upiorny",
+    "dziwnie przerażający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eerily",
+   "translations": [
+    "upiornie",
+    "niesamowicie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "effete",
+   "translations": [
+    "zniewieściały",
+    "wyczerpany",
+    "zdegenerowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "elation",
+   "translations": [
+    "uniesienie",
+    "radość",
+    "euforia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "elp",
+   "translations": [
+    "pomagać (gwarowo: ’elp = help)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "emerge",
+   "translations": [
+    "wyłaniać się",
+    "wynurzać się",
+    "wychodzić na jaw"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "emerged",
+     "code": "past"
+    },
+    {
+     "form": "emerging",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "en",
+   "translations": [
+    "(fr.) w",
+    "na (en fête = w świątecznym nastroju)"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "encrust",
+   "translations": [
+    "inkrustować",
+    "pokrywać skorupą",
+    "wysadzać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "encrusted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "endlessness",
+   "translations": [
+    "nieskończoność",
+    "bezkres"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "endurance",
+   "translations": [
+    "wytrzymałość",
+    "wytrwałość",
+    "znoszenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "enfold",
+   "translations": [
+    "otulić",
+    "objąć",
+    "owinąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "enfolded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "engagingly",
+   "translations": [
+    "ujmująco",
+    "czarująco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "engulf",
+   "translations": [
+    "pochłonąć",
+    "zalać",
+    "ogarnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "engulfed",
+     "code": "past"
+    },
+    {
+     "form": "engulfing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "enliven",
+   "translations": [
+    "ożywić",
+    "rozweselić",
+    "urozmaicić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "enlivening",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "enormity",
+   "translations": [
+    "ogrom",
+    "potworność",
+    "ciężar (winy)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "enthrone",
+   "translations": [
+    "intronizować",
+    "osadzić na tronie",
+    "wynieść"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "enticingly",
+   "translations": [
+    "nęcąco",
+    "kusząco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "er",
+   "translations": [
+    "jej",
+    "ją (gwarowo: ’er = her)",
+    "yyy (wahanie)"
+   ],
+   "pos": [
+    "pron",
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "erratic",
+   "translations": [
+    "nieregularny",
+    "kapryśny",
+    "nieprzewidywalny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ethics",
+   "translations": [
+    "etyka",
+    "zasady moralne"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "everlasting",
+   "translations": [
+    "wieczny",
+    "nieustający",
+    "trwały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "exaction",
+   "translations": [
+    "wymuszenie",
+    "żądanie",
+    "ściąganie opłat"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "exactions",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "exaggeratedly",
+   "translations": [
+    "przesadnie",
+    "w przesadny sposób"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "excited",
+   "translations": [
+    "podekscytowany",
+    "podniecony",
+    "poruszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expansively",
+   "translations": [
+    "wylewnie",
+    "swobodnie",
+    "szeroko"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expectant",
+   "translations": [
+    "oczekujący",
+    "pełen oczekiwania",
+    "w ciąży"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expectantly",
+   "translations": [
+    "wyczekująco",
+    "w oczekiwaniu"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expend",
+   "translations": [
+    "wydawać",
+    "zużywać",
+    "poświęcać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expertly",
+   "translations": [
+    "fachowo",
+    "umiejętnie",
+    "po mistrzowsku"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "expostulate",
+   "translations": [
+    "protestować",
+    "napominać",
+    "perswadować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "expostulated",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "exuberance",
+   "translations": [
+    "wylewność",
+    "żywiołowość",
+    "bujność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "eye-teeth",
+   "translations": [
+    "kły (górne)",
+    "(cut one's eye-teeth = nabrać doświadczenia)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "faint-hearted",
+   "translations": [
+    "tchórzliwy",
+    "bojaźliwy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fair-haired",
+   "translations": [
+    "jasnowłosy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "far-fixed",
+   "translations": [
+    "wpatrzony w dal",
+    "utkwiony w dali"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "far-flung",
+   "translations": [
+    "odległy",
+    "rozległy",
+    "rozproszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "faraway",
+   "translations": [
+    "daleki",
+    "odległy",
+    "nieobecny (o spojrzeniu)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fatalistically",
+   "translations": [
+    "fatalistycznie",
+    "z poczuciem nieuchronności"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fathomless",
+   "translations": [
+    "bezdenny",
+    "niezgłębiony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "feeble",
+   "translations": [
+    "słaby",
+    "mdły",
+    "nieudolny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "feebly",
+   "translations": [
+    "słabo",
+    "mdło"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "feelingly",
+   "translations": [
+    "z uczuciem",
+    "z przejęciem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fervently",
+   "translations": [
+    "gorąco",
+    "żarliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fervor",
+   "translations": [
+    "żar",
+    "zapał",
+    "gorliwość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fête",
+   "translations": [
+    "święto",
+    "festyn",
+    "przyjęcie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fever-born",
+   "translations": [
+    "zrodzony z gorączki",
+    "omamowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fever-ridden",
+   "translations": [
+    "trawiony gorączką",
+    "dotknięty gorączką"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "feverish",
+   "translations": [
+    "rozgorączkowany",
+    "gorączkowy",
+    "podniecony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "feverishly",
+   "translations": [
+    "gorączkowo",
+    "w podnieceniu"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fidgety",
+   "translations": [
+    "niespokojny",
+    "wiercący się",
+    "nerwowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fire-eater",
+   "translations": [
+    "połykacz ognia",
+    "(przenośnie) awanturnik"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "firelight",
+   "translations": [
+    "światło ognia",
+    "blask kominka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "flighty",
+   "translations": [
+    "lekkomyślny",
+    "kapryśny",
+    "niestały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fling",
+   "translations": [
+    "rzucać",
+    "ciskać",
+    "cisnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "flung",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "flip",
+   "translations": [
+    "fikołek",
+    "przerzucić",
+    "podrzucić",
+    "obrót w powietrzu"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "flit",
+   "translations": [
+    "przefruwać",
+    "śmigać",
+    "migotać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "flitted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "flourish",
+   "translations": [
+    "kwitnąć",
+    "prosperować",
+    "wymachiwać",
+    "zamaszysty gest"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "flourished",
+     "code": "past"
+    },
+    {
+     "form": "flourishing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "flower-filled",
+   "translations": [
+    "pełen kwiatów",
+    "zakwiecony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "flower-girl",
+   "translations": [
+    "sprzedawczyni kwiatów"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "flowery",
+   "translations": [
+    "kwiecisty",
+    "kwiatowy",
+    "w kwiaty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fly-weight",
+   "translations": [
+    "waga musza",
+    "lekki jak piórko"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "flyin",
+   "translations": [
+    "latający (gwarowo: flyin’ = flying)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fondly",
+   "translations": [
+    "czule",
+    "z czułością",
+    "naiwnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "footstep",
+   "translations": [
+    "krok",
+    "odgłos kroków",
+    "ślad stopy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "footsteps",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "forbearance",
+   "translations": [
+    "powściągliwość",
+    "wyrozumiałość",
+    "cierpliwość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "forthright",
+   "translations": [
+    "szczery",
+    "bezpośredni",
+    "otwarty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "forty-to-one",
+   "translations": [
+    "czterdzieści do jednego (szanse w zakładach)"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "foster",
+   "translations": [
+    "pielęgnować",
+    "wspierać",
+    "wychowywać (np. dziecko)",
+    "zastępczy"
+   ],
+   "pos": [
+    "verb",
+    "adj"
+   ],
+   "forms": [
+    {
+     "form": "fostered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "fractiousness",
+   "translations": [
+    "marudzenie",
+    "kłótliwość",
+    "drażliwość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "frantic",
+   "translations": [
+    "szaleńczy",
+    "oszalały",
+    "spanikowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fretful",
+   "translations": [
+    "zrzędliwy",
+    "marudny",
+    "niespokojny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fretfully",
+   "translations": [
+    "marudnie",
+    "niespokojnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "frightful",
+   "translations": [
+    "straszny",
+    "okropny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "frightfully",
+   "translations": [
+    "strasznie",
+    "okropnie",
+    "(potocznie) bardzo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "frigid",
+   "translations": [
+    "lodowaty",
+    "oziębły",
+    "chłodny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "frock",
+   "translations": [
+    "sukienka",
+    "suknia",
+    "habit"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fully",
+   "translations": [
+    "w pełni",
+    "całkowicie",
+    "zupełnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fumblingly",
+   "translations": [
+    "niezgrabnie",
+    "szperając",
+    "po omacku"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fusty",
+   "translations": [
+    "stęchły",
+    "zatęchły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "fuzzy-wuzzy",
+   "translations": [
+    "(historycznie, obraźliwie) przezwisko Sudańczyków",
+    "kędzierzawy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "g-gentleman",
+   "translations": [
+    "d-dżentelmen (jąkanie się)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gad",
+   "translations": [
+    "(by gad) na Boga!",
+    "rety!"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "garn",
+   "translations": [
+    "ee tam!",
+    "co ty! (gwarowo, cockney: garn = go on)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gash",
+   "translations": [
+    "głębokie cięcie",
+    "rana cięta",
+    "rozciąć"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gasp",
+   "translations": [
+    "dyszeć",
+    "zachłysnąć się",
+    "westchnienie z zaskoczenia"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "gasped",
+     "code": "past"
+    },
+    {
+     "form": "gasping",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "gaunt-eyed",
+   "translations": [
+    "o zapadniętych oczach",
+    "wychudzony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gaze",
+   "translations": [
+    "wpatrywać się",
+    "patrzeć",
+    "spojrzenie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "gazed",
+     "code": "past"
+    },
+    {
+     "form": "gazing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "geniality",
+   "translations": [
+    "serdeczność",
+    "uprzejmość",
+    "życzliwe usposobienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "giddiness",
+   "translations": [
+    "zawroty głowy",
+    "oszołomienie",
+    "lekkomyślność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gift-stone",
+   "translations": [
+    "kamień-dar",
+    "kamień podarunkowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gird",
+   "translations": [
+    "przepasać",
+    "opasać",
+    "przygotować się (do walki)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "girded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "girdle",
+   "translations": [
+    "pas",
+    "opasanie",
+    "krótki pas biodrowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "girlhood",
+   "translations": [
+    "dzieciństwo i młodość dziewczęca"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "givin",
+   "translations": [
+    "dając (gwarowo: givin’ = giving)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gleam",
+   "translations": [
+    "blask",
+    "błysk",
+    "lśnić"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "glide",
+   "translations": [
+    "szybować",
+    "sunąć",
+    "ślizgać się",
+    "ślizg"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "glimmer",
+   "translations": [
+    "migotanie",
+    "słaby blask",
+    "migotać"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "glittery",
+   "translations": [
+    "błyszczący",
+    "skrzący się"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gloom",
+   "translations": [
+    "mrok",
+    "ponurość",
+    "przygnębienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "go-look-see",
+   "translations": [
+    "wypad na zwiady",
+    "„pójść i zobaczyć”"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "goddess-woman",
+   "translations": [
+    "kobieta-bogini"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "goddess-woman's",
+     "code": ""
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "goin",
+   "translations": [
+    "idąc (gwarowo: goin’ = going)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "golden-haired",
+   "translations": [
+    "złotowłosy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "golly",
+   "translations": [
+    "rety!",
+    "o rany!",
+    "ojej!"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gone-at-the-knees",
+   "translations": [
+    "zniszczony na kolanach",
+    "wytarty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "good-afternoon",
+   "translations": [
+    "dzień dobry (po południu)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "good-night",
+   "translations": [
+    "dobranoc"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gown",
+   "translations": [
+    "suknia",
+    "toga",
+    "fartuch"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grandsire",
+   "translations": [
+    "dziad",
+    "praojciec (archaicznie)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gratify",
+   "translations": [
+    "sprawiać przyjemność",
+    "zaspokajać",
+    "zadowalać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "gratifying",
+   "translations": [
+    "przyjemny",
+    "satysfakcjonujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grave-eyed",
+   "translations": [
+    "o poważnym spojrzeniu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grievance",
+   "translations": [
+    "skarga",
+    "żal",
+    "krzywda"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grimed",
+   "translations": [
+    "ubrudzony",
+    "poczerniały od brudu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grimy",
+   "translations": [
+    "brudny",
+    "utytłany",
+    "zakopcony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grist",
+   "translations": [
+    "ziarno do mielenia",
+    "(grist for the mill) materiał do wykorzystania"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "grope",
+   "translations": [
+    "szukać po omacku",
+    "macać",
+    "grzebać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "groped",
+     "code": "past"
+    },
+    {
+     "form": "groping",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "grumble",
+   "translations": [
+    "narzekać",
+    "mruczeć",
+    "bulgotać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "grumbling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "guidebook",
+   "translations": [
+    "przewodnik (książka)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "guiltlessness",
+   "translations": [
+    "niewinność",
+    "bezwinność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "guise",
+   "translations": [
+    "pozór",
+    "maska",
+    "postać"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hackin",
+   "translations": [
+    "rąbiąc",
+    "docinając (hackin’ at you = naskakując na ciebie)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hadn't",
+   "translations": [
+    "nie miał",
+    "nie (czas zaprzeszły)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "half-packed",
+   "translations": [
+    "na wpół spakowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "handhold",
+   "translations": [
+    "punkt chwytu",
+    "uchwyt"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "handholds",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "hangin",
+   "translations": [
+    "wisząc",
+    "zwisając (gwarowo: hangin’ = hanging)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hard-boiled",
+   "translations": [
+    "ugotowany na twardo",
+    "twardy",
+    "wyrachowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hard-breathing",
+   "translations": [
+    "ciężko dyszący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "harmless-looking",
+   "translations": [
+    "niewinnie wyglądający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hasn't",
+   "translations": [
+    "nie ma",
+    "nie (czas dokonany)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hazily",
+   "translations": [
+    "mgliście",
+    "niejasno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hazy",
+   "translations": [
+    "mglisty",
+    "zamglony",
+    "niejasny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "headman",
+   "translations": [
+    "naczelnik wsi",
+    "przywódca",
+    "wódz plemienia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hearth-rug",
+   "translations": [
+    "dywanik przed kominkiem"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heathenish",
+   "translations": [
+    "pogański",
+    "barbarzyński"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heave",
+   "translations": [
+    "dźwigać",
+    "unosić się",
+    "falować",
+    "westchnąć",
+    "falowanie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "heaving",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "heaven-born",
+   "translations": [
+    "zesłany z nieba",
+    "nadzwyczaj utalentowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heavy-chinned",
+   "translations": [
+    "o ciężkiej szczęce",
+    "o masywnym podbródku"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heavy-shouldered",
+   "translations": [
+    "barczysty",
+    "o szerokich ramionach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hebben",
+   "translations": [
+    "niebo (gwarowo: hebben = heaven)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heedless",
+   "translations": [
+    "nieuważny",
+    "lekkomyślny",
+    "nieostrożny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "heedlessly",
+   "translations": [
+    "nieuważnie",
+    "lekkomyślnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "henceforth",
+   "translations": [
+    "odtąd",
+    "od tej pory"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "herbage",
+   "translations": [
+    "roślinność zielna",
+    "pastwisko"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hereafter",
+   "translations": [
+    "odtąd",
+    "w przyszłości",
+    "życie pozagrobowe"
+   ],
+   "pos": [
+    "adv",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hero-worship",
+   "translations": [
+    "uwielbienie bohatera",
+    "kult bohatera"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hideousness",
+   "translations": [
+    "ohyda",
+    "szkaradność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hijjus-lookin",
+   "translations": [
+    "ohydnie wyglądający (gwarowo: hijjus-lookin’ = hideous-looking)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hitch",
+   "translations": [
+    "przeszkoda",
+    "kłopot",
+    "zaczepić",
+    "zahaczyć"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "hitched",
+     "code": "past"
+    },
+    {
+     "form": "hitches",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "hole-and-corner",
+   "translations": [
+    "potajemny",
+    "podejrzany",
+    "ukryty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "home-maker",
+   "translations": [
+    "gospodyni domowa",
+    "osoba tworząca dom"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hopeful",
+   "translations": [
+    "pełen nadziei",
+    "obiecujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hopefully",
+   "translations": [
+    "z nadzieją",
+    "miejmy nadzieję"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "horizon-trained",
+   "translations": [
+    "wyćwiczony w patrzeniu w dal"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "horrid",
+   "translations": [
+    "okropny",
+    "wstrętny",
+    "odrażający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "horrified",
+   "translations": [
+    "przerażony",
+    "zgrozą napełniony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "horseflesh",
+   "translations": [
+    "konie (jako zwierzęta)",
+    "wartościowe konie",
+    "koniny"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "household",
+   "translations": [
+    "gospodarstwo domowe",
+    "domownicy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "huddle",
+   "translations": [
+    "kulić się",
+    "stłoczyć się",
+    "skupiać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "huddled",
+     "code": "past"
+    },
+    {
+     "form": "huddling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "huff",
+   "translations": [
+    "fochy",
+    "napad złości (in a huff = obrażony)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "humorous",
+   "translations": [
+    "humorystyczny",
+    "zabawny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "humorously",
+   "translations": [
+    "żartobliwie",
+    "humorystycznie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hunch",
+   "translations": [
+    "przeczucie",
+    "garbić się"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "hunched",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "hunched-up",
+   "translations": [
+    "skulony",
+    "podciągnięty (o kolanach)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "hysterics",
+   "translations": [
+    "histeria",
+    "atak histerii"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "i'd",
+   "translations": [
+    "(ja) bym",
+    "(ja) miałem (I would / I had)"
+   ],
+   "pos": [
+    "pron",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "i'll",
+   "translations": [
+    "(ja) będę",
+    "(ja) zrobię"
+   ],
+   "pos": [
+    "pron",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "i'm",
+   "translations": [
+    "jestem",
+    "(ja) jestem"
+   ],
+   "pos": [
+    "pron",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "i've",
+   "translations": [
+    "mam",
+    "(ja) już (czas dokonany)"
+   ],
+   "pos": [
+    "pron",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ill-spent",
+   "translations": [
+    "źle spędzony",
+    "zmarnowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ill-used",
+   "translations": [
+    "źle potraktowany",
+    "skrzywdzony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "illuminatingly",
+   "translations": [
+    "w sposób odsłaniający prawdę",
+    "wyjaśniająco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "im",
+   "translations": [
+    "go",
+    "jego (gwarowo: ’im = him)"
+   ],
+   "pos": [
+    "pron"
+   ],
+   "auto": true
+  },
+  {
+   "word": "immensity",
+   "translations": [
+    "ogrom",
+    "bezmiar"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "impassive",
+   "translations": [
+    "obojętny",
+    "nieporuszony",
+    "niewzruszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "impassivity",
+   "translations": [
+    "obojętność",
+    "spokój",
+    "niewzruszoność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "impending",
+   "translations": [
+    "nieuchronny",
+    "zbliżający się",
+    "grożący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "imperious",
+   "translations": [
+    "władczy",
+    "rozkazujący",
+    "apodyktyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "implication",
+   "translations": [
+    "implikacja",
+    "insynuacja",
+    "wniosek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "importunate",
+   "translations": [
+    "natarczywy",
+    "nachalny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "impose",
+   "translations": [
+    "narzucać",
+    "nakładać",
+    "wymuszać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "imposed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "impotent",
+   "translations": [
+    "bezsilny",
+    "niemocny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "impotently",
+   "translations": [
+    "bezsilnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inaccessibility",
+   "translations": [
+    "niedostępność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inaccurate",
+   "translations": [
+    "niedokładny",
+    "niepoprawny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inarticulate",
+   "translations": [
+    "niewyraźny",
+    "niezdolny wysłowić się",
+    "bez słów"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inarticulateness",
+   "translations": [
+    "niewyraźność",
+    "niemożność wysłowienia się"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "incidental",
+   "translations": [
+    "przypadkowy",
+    "uboczny",
+    "dodatkowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inclined",
+   "translations": [
+    "skłonny",
+    "nachylony",
+    "mający ochotę"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "incoherency",
+   "translations": [
+    "niespójność",
+    "bełkot",
+    "brak związku"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "incoherencies",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "inconsequent",
+   "translations": [
+    "niekonsekwentny",
+    "nielogiczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inconsiderable",
+   "translations": [
+    "nieznaczny",
+    "niewielki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "incredulous",
+   "translations": [
+    "niedowierzający",
+    "sceptyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "incredulously",
+   "translations": [
+    "z niedowierzaniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "incurious",
+   "translations": [
+    "nieciekawy",
+    "obojętny",
+    "niezainteresowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "indemnity",
+   "translations": [
+    "odszkodowanie",
+    "gwarancja",
+    "zabezpieczenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "indignant",
+   "translations": [
+    "oburzony",
+    "rozgniewany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "indignantly",
+   "translations": [
+    "z oburzeniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "induce",
+   "translations": [
+    "nakłonić",
+    "wywołać",
+    "skłonić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "induced",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "indulgently",
+   "translations": [
+    "pobłażliwie",
+    "z wyrozumiałością"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inescapable",
+   "translations": [
+    "nieunikniony",
+    "nieuchronny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "infringement",
+   "translations": [
+    "naruszenie (praw)",
+    "pogwałcenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ingratiate",
+   "translations": [
+    "wkradać się w łaski",
+    "przypodobać się",
+    "podlizywać się (ingratiating = przymilny)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "ingratiating",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "iniquity",
+   "translations": [
+    "niegodziwość",
+    "bezprawie",
+    "zło"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "iniquities",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "inquire",
+   "translations": [
+    "pytać",
+    "dowiadywać się",
+    "zasięgać informacji"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "inquired",
+     "code": "past"
+    },
+    {
+     "form": "inquiring",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "inquiringly",
+   "translations": [
+    "pytająco",
+    "z zaciekawieniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inscrutable",
+   "translations": [
+    "nieodgadniony",
+    "tajemniczy",
+    "niezbadany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "insistent",
+   "translations": [
+    "natarczywy",
+    "uporczywy",
+    "domagający się"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "intent",
+   "translations": [
+    "zdecydowany",
+    "skupiony",
+    "zamiar",
+    "intencja"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "intently",
+   "translations": [
+    "uważnie",
+    "z napięciem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "intentness",
+   "translations": [
+    "skupienie",
+    "napięta uwaga"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "interminable",
+   "translations": [
+    "niekończący się",
+    "nieskończenie długi"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "intrude",
+   "translations": [
+    "narzucać się",
+    "wtargnąć",
+    "przeszkadzać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inward",
+   "translations": [
+    "wewnętrzny",
+    "skierowany do wewnątrz"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "inwardly",
+   "translations": [
+    "wewnętrznie",
+    "w głębi duszy"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "irritable",
+   "translations": [
+    "drażliwy",
+    "poirytowany",
+    "łatwo wpadający w złość"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "irritatin",
+   "translations": [
+    "irytujący (gwarowo: irritatin’ = irritating)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "isn't",
+   "translations": [
+    "nie jest"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ivory",
+   "translations": [
+    "kość słoniowa",
+    "kolor kości słoniowej"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jag",
+   "translations": [
+    "ząbek",
+    "zadzior",
+    "wypustka"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jagged",
+   "translations": [
+    "poszarpany",
+    "nierówny",
+    "ząbkowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jerkily",
+   "translations": [
+    "szarpiąc",
+    "urywanie",
+    "spazmatycznie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jerky",
+   "translations": [
+    "szarpany",
+    "urywany",
+    "nierówny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jinks",
+   "translations": [
+    "hulanki",
+    "wybryki (high jinks = wesołe hulanki)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jolly",
+   "translations": [
+    "wesoły",
+    "radosny",
+    "(brytyjskie) bardzo"
+   ],
+   "pos": [
+    "adj",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "joy-of-life",
+   "translations": [
+    "radość życia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "joyous",
+   "translations": [
+    "radosny",
+    "wesoły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "jumpy",
+   "translations": [
+    "nerwowy",
+    "płochliwy",
+    "podskakujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "keen",
+   "translations": [
+    "zapalony",
+    "chętny",
+    "ostry",
+    "przenikliwy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "forms": [
+    {
+     "form": "keenest",
+     "code": "sup"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "khaki-covered",
+   "translations": [
+    "pokryty materiałem khaki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "khaki-swathed",
+   "translations": [
+    "owinięty w khaki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "killin",
+   "translations": [
+    "zabijając (gwarowo: killin’ = killing)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "knife-thrust",
+   "translations": [
+    "pchnięcie nożem",
+    "cios nożem"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "l-loved",
+   "translations": [
+    "k-kochał (jąkanie się: l-loved = loved)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "labored",
+   "translations": [
+    "ciężki",
+    "wymuszony",
+    "mozolny (np. oddech)"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "laconics",
+   "translations": [
+    "lakoniczne wypowiedzi",
+    "zwięzłość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "laden",
+   "translations": [
+    "obładowany",
+    "objuczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lag",
+   "translations": [
+    "opóźniać się",
+    "zostawać w tyle",
+    "opóźnienie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "lagged",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "lamplight",
+   "translations": [
+    "światło lampy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lap-dog",
+   "translations": [
+    "piesek salonowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "largeness",
+   "translations": [
+    "wielkość",
+    "rozmiar",
+    "ogrom"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "leavin",
+   "translations": [
+    "zostawiając",
+    "opuszczając (gwarowo: leavin’ = leaving)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ledge",
+   "translations": [
+    "występ skalny",
+    "półka",
+    "gzyms"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lessen",
+   "translations": [
+    "zmniejszyć",
+    "osłabić",
+    "zmaleć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "lessened",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "level-eyed",
+   "translations": [
+    "patrzący prosto",
+    "o spokojnym spojrzeniu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "levity",
+   "translations": [
+    "lekkomyślność",
+    "niestosowna wesołość",
+    "frywolność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lieu",
+   "translations": [
+    "miejsce (in lieu of = zamiast)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "light-footed",
+   "translations": [
+    "lekkonogi",
+    "o lekkim kroku"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "light-headed",
+   "translations": [
+    "oszołomiony",
+    "lekkomyślny",
+    "mający zawroty głowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "likeness",
+   "translations": [
+    "podobieństwo",
+    "portret"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "limitation",
+   "translations": [
+    "ograniczenie",
+    "limit",
+    "przedawnienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "limpness",
+   "translations": [
+    "wiotkość",
+    "bezwładność",
+    "zwiotczenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "linger",
+   "translations": [
+    "ociągać się",
+    "zwlekać",
+    "przeciągać się",
+    "nie znikać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "lingered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "little-known",
+   "translations": [
+    "mało znany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "living-room",
+   "translations": [
+    "salon",
+    "pokój dzienny"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lone",
+   "translations": [
+    "samotny",
+    "pojedynczy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "long-deserted",
+   "translations": [
+    "od dawna opuszczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "long-lost",
+   "translations": [
+    "dawno utracony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "looker-on",
+   "translations": [
+    "widz",
+    "obserwator"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lookin",
+   "translations": [
+    "patrząc (gwarowo: lookin’ = looking)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "loosen",
+   "translations": [
+    "poluzować",
+    "rozluźnić",
+    "rozwiązać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "loosened",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "lore",
+   "translations": [
+    "wiedza ludowa",
+    "tradycja",
+    "podania"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lorgnon",
+   "translations": [
+    "binokle na rączce",
+    "lornetka teatralna na rączce"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "loth",
+   "translations": [
+    "niechętny",
+    "niezdecydowany (archaiczna pisownia loath)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lovable",
+   "translations": [
+    "sympatyczny",
+    "godny miłości",
+    "uroczy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "low-voiced",
+   "translations": [
+    "mówiący cicho",
+    "o cichym głosie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "luck-piece",
+   "translations": [
+    "amulet na szczęście",
+    "talizman"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "luckless",
+   "translations": [
+    "pechowy",
+    "nieszczęsny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lumps",
+   "translations": [
+    "kostki (cukru)",
+    "grudki",
+    "bryły",
+    "guzy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "luncheon",
+   "translations": [
+    "lunch",
+    "obiad (uroczysty posiłek w południe)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lurch",
+   "translations": [
+    "zachwiać się",
+    "zatoczyć się",
+    "przechył (leave in the lurch = zostawić w opałach)"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lurid",
+   "translations": [
+    "krzykliwy",
+    "makabryczny",
+    "jaskrawy",
+    "sensacyjny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lush",
+   "translations": [
+    "bujny",
+    "soczysty",
+    "zielony",
+    "luksusowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "lyin",
+   "translations": [
+    "leżąc (gwarowo: lyin’ = lying)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ma'am",
+   "translations": [
+    "proszę pani",
+    "pani (grzeczny zwrot)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "machine-readable",
+   "translations": [
+    "czytelny dla maszyn",
+    "w formie elektronicznej"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "magnificent",
+   "translations": [
+    "wspaniały",
+    "okazały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "magnificently",
+   "translations": [
+    "wspaniale",
+    "okazale"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "makin",
+   "translations": [
+    "robiąc (gwarowo: makin’ = making)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "malcontent",
+   "translations": [
+    "malkontent",
+    "niezadowolony",
+    "narzekający"
+   ],
+   "pos": [
+    "noun",
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "man-hunt",
+   "translations": [
+    "obława",
+    "pościg za człowiekiem"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "man-size",
+   "translations": [
+    "wielki",
+    "dla dorosłego mężczyzny",
+    "dużych rozmiarów"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "manifestly",
+   "translations": [
+    "ewidentnie",
+    "w sposób oczywisty",
+    "jawnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mantel",
+   "translations": [
+    "półka nad kominkiem",
+    "gzyms kominka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "marksmanship",
+   "translations": [
+    "celność strzelania",
+    "strzelectwo"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "marvel",
+   "translations": [
+    "dziwić się",
+    "podziwiać",
+    "cud",
+    "zdumiewać"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "marveled",
+     "code": "past"
+    },
+    {
+     "form": "marveling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "match-box",
+   "translations": [
+    "pudełko zapałek"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "melodramatic",
+   "translations": [
+    "melodramatyczny",
+    "przesadnie dramatyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "merchantability",
+   "translations": [
+    "przydatność handlowa",
+    "wartość handlowa"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mid-air",
+   "translations": [
+    "w powietrzu",
+    "w locie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mid-victorian",
+   "translations": [
+    "z połowy epoki wiktoriańskiej"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "militant",
+   "translations": [
+    "wojowniczy",
+    "bojowy",
+    "bojownik"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "militantly",
+   "translations": [
+    "wojowniczo",
+    "bojowo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mingle",
+   "translations": [
+    "mieszać się",
+    "łączyć się",
+    "przemieszać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "mingled",
+     "code": "past"
+    },
+    {
+     "form": "mingling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "minimum",
+   "translations": [
+    "minimum",
+    "najmniejsza ilość",
+    "najniższy"
+   ],
+   "pos": [
+    "noun",
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "miraculous",
+   "translations": [
+    "cudowny",
+    "niezwykły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "miraculously",
+   "translations": [
+    "cudownie",
+    "cudem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mirage-like",
+   "translations": [
+    "jak miraż",
+    "przypominający fatamorganę"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mirth",
+   "translations": [
+    "wesołość",
+    "radość",
+    "śmiech"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mislay",
+   "translations": [
+    "zawieruszyć",
+    "zapodziać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "mislaid",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "mmmm",
+   "translations": [
+    "mmm (pomruk zastanowienia lub aprobaty)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mmmmm",
+   "translations": [
+    "mmmm (przeciągły pomruk)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "modification",
+   "translations": [
+    "modyfikacja",
+    "zmiana",
+    "przeróbka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "monopolize",
+   "translations": [
+    "monopolizować",
+    "zawładnąć",
+    "zagarnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "monopolized",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "motion-picture",
+   "translations": [
+    "film",
+    "obraz filmowy",
+    "filmowy"
+   ],
+   "pos": [
+    "noun",
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mountain-top",
+   "translations": [
+    "szczyt góry"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mourn",
+   "translations": [
+    "opłakiwać",
+    "być w żałobie"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mr",
+   "translations": [
+    "pan (przed nazwiskiem)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mrs",
+   "translations": [
+    "pani (przed nazwiskiem mężatki)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "muddle",
+   "translations": [
+    "mieszać",
+    "plątać",
+    "bałagan",
+    "brnąć (muddling through = jakoś sobie radzić)"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "muddling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "murderous",
+   "translations": [
+    "morderczy",
+    "zabójczy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "murmurings",
+   "translations": [
+    "pomruki",
+    "szmery",
+    "narzekanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "murmurous",
+   "translations": [
+    "szemrzący",
+    "pomrukujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "mutilation",
+   "translations": [
+    "okaleczenie",
+    "zniekształcenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "my-dear",
+   "translations": [
+    "moja droga",
+    "mój drogi (zwrot)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "my-dears",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "n-not",
+   "translations": [
+    "n-nie (jąkanie się)"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "naïve",
+   "translations": [
+    "naiwny",
+    "prostoduszny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nasty",
+   "translations": [
+    "paskudny",
+    "wstrętny",
+    "nieprzyjemny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "naughtiness",
+   "translations": [
+    "psoty",
+    "niegrzeczność",
+    "swawola"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "near-sighted",
+   "translations": [
+    "krótkowzroczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "necessitous",
+   "translations": [
+    "konieczny",
+    "ubogi",
+    "potrzebujący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nervousness",
+   "translations": [
+    "nerwowość",
+    "trema",
+    "niepokój"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nervy",
+   "translations": [
+    "nerwowy",
+    "(potocznie) odważny",
+    "bezczelny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "never-never-land",
+   "translations": [
+    "kraina marzeń",
+    "kraina Nigdziebądź"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nick",
+   "translations": [
+    "nacięcie",
+    "szczerba",
+    "(brytyjskie, potocznie) ukraść",
+    "aresztować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nobody",
+   "translations": [
+    "nikt"
+   ],
+   "pos": [
+    "pron"
+   ],
+   "auto": true
+  },
+  {
+   "word": "noiseless",
+   "translations": [
+    "bezgłośny",
+    "cichy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nonproprietary",
+   "translations": [
+    "nieobjęty prawem własności",
+    "w swobodnym formacie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nor",
+   "translations": [
+    "ani",
+    "ani też",
+    "i nie"
+   ],
+   "pos": [
+    "conj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "noway",
+   "translations": [
+    "w żaden sposób",
+    "wcale nie (gwarowo)"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "forms": [
+    {
+     "form": "noways",
+     "code": ""
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "nullah",
+   "translations": [
+    "wąwóz",
+    "suche koryto rzeki (w Indiach)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nursery",
+   "translations": [
+    "pokój dziecięcy",
+    "żłobek",
+    "szkółka roślin"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "nuzzle",
+   "translations": [
+    "trącać nosem",
+    "tulić się",
+    "ocierać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "nuzzled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "ober",
+   "translations": [
+    "nad (gwarowo: ober = over)"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "oblique",
+   "translations": [
+    "ukośny",
+    "skośny",
+    "pośredni"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "offense",
+   "translations": [
+    "obraza",
+    "przestępstwo",
+    "atak"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "oh-h-h-h",
+   "translations": [
+    "oooch (przeciągłe westchnienie)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "oho",
+   "translations": [
+    "aha!",
+    "no proszę!"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ome",
+   "translations": [
+    "dom (gwarowo: ’ome = home)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "one-sidedly",
+   "translations": [
+    "jednostronnie",
+    "krzywo"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "one-tenth",
+   "translations": [
+    "jedna dziesiąta"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "opalescent",
+   "translations": [
+    "opalizujący",
+    "mieniący się"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "opportune",
+   "translations": [
+    "dogodny",
+    "odpowiedni",
+    "na czasie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "opprobrious",
+   "translations": [
+    "haniebny",
+    "obelżywy",
+    "zniesławiający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "outlive",
+   "translations": [
+    "przeżyć",
+    "przetrwać (kogoś lub coś)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "outlived",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "outlook",
+   "translations": [
+    "perspektywy",
+    "pogląd",
+    "widok"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "outlying",
+   "translations": [
+    "odległy",
+    "położony na uboczu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "overgrown",
+   "translations": [
+    "zarośnięty",
+    "przerośnięty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "overhang",
+   "translations": [
+    "zwisać",
+    "sterczeć nad",
+    "występ"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "overhangs",
+     "code": "3sg"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "overrule",
+   "translations": [
+    "odrzucić",
+    "uchylić",
+    "przegłosować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "overruled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "overstate",
+   "translations": [
+    "przesadzać",
+    "wyolbrzymiać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "overstating",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "overstrung",
+   "translations": [
+    "nadmiernie napięty",
+    "rozstrojony nerwowo"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "overwhelmingly",
+   "translations": [
+    "przytłaczająco",
+    "zdecydowanie",
+    "przeważająco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "palpitant",
+   "translations": [
+    "drżący",
+    "szybko bijący",
+    "spazmatyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pals",
+   "translations": [
+    "kumple",
+    "koledzy",
+    "kompani"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "parch",
+   "translations": [
+    "wysuszyć",
+    "spalić",
+    "wyschnąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "parching",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "parched",
+   "translations": [
+    "spragniony",
+    "wyschnięty",
+    "wysuszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "parlor",
+   "translations": [
+    "salon",
+    "pokój gościnny",
+    "(amerykańskie) zakład usługowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pat",
+   "translations": [
+    "klepać",
+    "poklepać",
+    "klepnięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "patted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "patter",
+   "translations": [
+    "tupotać",
+    "stukać (np. o deszczu)",
+    "tupot"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "pattered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "pearly",
+   "translations": [
+    "perłowy",
+    "perłowo-biały"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "peep",
+   "translations": [
+    "zerkać",
+    "podglądać",
+    "piszczeć",
+    "zerknięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "peeped",
+     "code": "past"
+    },
+    {
+     "form": "peeping",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "penitential",
+   "translations": [
+    "pokutny",
+    "skruszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "perceptibly",
+   "translations": [
+    "dostrzegalnie",
+    "zauważalnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "père",
+   "translations": [
+    "(fr.) ojciec",
+    "senior (po nazwisku, np. Dumas père)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "perplex",
+   "translations": [
+    "wprawiać w zakłopotanie",
+    "zdumiewać",
+    "komplikować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "perplexing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "perversely",
+   "translations": [
+    "przekornie",
+    "przewrotnie",
+    "perwersyjnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "philosophic",
+   "translations": [
+    "filozoficzny",
+    "rozważny",
+    "stoicki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "picturesqueness",
+   "translations": [
+    "malowniczość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pigeonhole",
+   "translations": [
+    "skatalogować",
+    "zaszufladkować",
+    "przegródka"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "pigeonholed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "pin-point",
+   "translations": [
+    "punkcik",
+    "dokładnie wskazać"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "pin-points",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "pin-scratch",
+   "translations": [
+    "ślad po szpilce",
+    "zadrapanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "pin-scratches",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "ping",
+   "translations": [
+    "brzęk",
+    "pyknięcie",
+    "dzwonić",
+    "pingować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pinion",
+   "translations": [
+    "lotka (skrzydło ptaka)",
+    "pętać ręce",
+    "unieruchomić"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "pinions",
+     "code": "pl"
+    },
+    {
+     "form": "pinioning",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "pink-cheeked",
+   "translations": [
+    "o różowych policzkach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pinpoint",
+   "translations": [
+    "punkcik",
+    "dokładnie wskazać"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pipe-dream",
+   "translations": [
+    "mrzonka",
+    "fantazja",
+    "złudzenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "piteous",
+   "translations": [
+    "żałosny",
+    "budzący litość"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "piteously",
+   "translations": [
+    "żałośnie",
+    "błagalnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pitiably",
+   "translations": [
+    "żałośnie",
+    "w sposób godny litości"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pityingly",
+   "translations": [
+    "ze współczuciem",
+    "z litością"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "placate",
+   "translations": [
+    "ułagodzić",
+    "udobruchać",
+    "uspokoić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "plaintively",
+   "translations": [
+    "żałośnie",
+    "skargą",
+    "płaczliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "plenty",
+   "translations": [
+    "mnóstwo",
+    "dużo",
+    "obfitość"
+   ],
+   "pos": [
+    "noun",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "plod",
+   "translations": [
+    "brnąć",
+    "wlec się",
+    "mozolnie iść"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "plodding",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "plume",
+   "translations": [
+    "pióropusz",
+    "pióro",
+    "smuga (dymu)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "plumes",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "plump",
+   "translations": [
+    "pulchny",
+    "tłuściutki",
+    "krągły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "plunge",
+   "translations": [
+    "zanurzyć się",
+    "rzucić się",
+    "wpaść",
+    "gwałtowny spadek"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "plunged",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "policeman",
+   "translations": [
+    "policjant"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ponderosity",
+   "translations": [
+    "ociężałość",
+    "ciężkość",
+    "powaga"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "prance",
+   "translations": [
+    "harcować",
+    "paradować",
+    "podskakiwać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "pranced",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "preciousness",
+   "translations": [
+    "drogocenność",
+    "kosztowność",
+    "afektacja"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "proceed",
+   "translations": [
+    "kontynuować",
+    "przejść dalej",
+    "postępować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "proceeded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "prod",
+   "translations": [
+    "szturchnąć",
+    "dźgnąć",
+    "zachęcać",
+    "szturchnięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "prodded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "proffer",
+   "translations": [
+    "ofiarować",
+    "podać",
+    "zaproponować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "proffered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "profile",
+   "translations": [
+    "profil",
+    "sylwetka",
+    "zarys"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "propitiatory",
+   "translations": [
+    "przebłagalny",
+    "łagodzący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "protective",
+   "translations": [
+    "ochronny",
+    "opiekuńczy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pukka",
+   "translations": [
+    "prawdziwy",
+    "pierwszorzędny",
+    "solidny (z hindi)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pullin",
+   "translations": [
+    "ciągnąc (gwarowo: pullin’ = pulling)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "purposeful",
+   "translations": [
+    "celowy",
+    "zdecydowany",
+    "zdeterminowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "purposefully",
+   "translations": [
+    "celowo",
+    "zdecydowanie",
+    "z determinacją"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "pushed-back",
+   "translations": [
+    "odgarnięty do tyłu",
+    "odsunięty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "puzzlement",
+   "translations": [
+    "zakłopotanie",
+    "zdumienie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "puzzlingly",
+   "translations": [
+    "zagadkowo",
+    "zdumiewająco",
+    "w sposób nieodgadniony"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "quaint",
+   "translations": [
+    "osobliwy",
+    "staroświecki",
+    "urokliwie dziwny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "quaintly",
+   "translations": [
+    "osobliwie",
+    "w staroświecki sposób"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "quasi-freedom",
+   "translations": [
+    "pozorna wolność",
+    "niby-wolność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "quibble",
+   "translations": [
+    "czepiać się",
+    "sprzeczać się o drobiazgi",
+    "wykręt"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "radiant",
+   "translations": [
+    "promienny",
+    "rozpromieniony",
+    "jaśniejący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rapturously",
+   "translations": [
+    "z zachwytem",
+    "w uniesieniu"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rashness",
+   "translations": [
+    "pochopność",
+    "nierozwaga",
+    "zuchwałość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rat-hole",
+   "translations": [
+    "szczurza nora",
+    "(przenośnie) dziura"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "re-use",
+   "translations": [
+    "użyć ponownie",
+    "ponownie wykorzystać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "readable",
+   "translations": [
+    "czytelny",
+    "przystępny do czytania"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "readin",
+   "translations": [
+    "czytając (gwarowo: readin’ = reading)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reasonableness",
+   "translations": [
+    "rozsądek",
+    "racjonalność",
+    "umiarkowanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reassuringly",
+   "translations": [
+    "uspokajająco",
+    "dodając otuchy"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "recall",
+   "translations": [
+    "przypominać sobie",
+    "przywołać",
+    "odwołać"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "recalled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "receptiveness",
+   "translations": [
+    "otwartość",
+    "podatność",
+    "chłonność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "recognition",
+   "translations": [
+    "rozpoznanie",
+    "uznanie",
+    "poznanie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "red-cheeked",
+   "translations": [
+    "o rumianych policzkach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reëstablish",
+   "translations": [
+    "ponownie ustanowić",
+    "na nowo urządzić",
+    "odbudować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "reëstablished",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "regretfully",
+   "translations": [
+    "z żalem",
+    "ze smutkiem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "regulate",
+   "translations": [
+    "regulować",
+    "kontrolować",
+    "uregulować prawnie"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "regulating",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "rejoin",
+   "translations": [
+    "dołączyć ponownie",
+    "odpowiedzieć ostro",
+    "wrócić do"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "rejoined",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "relish",
+   "translations": [
+    "upodobanie",
+    "smakowanie",
+    "apetyt",
+    "delektować się"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "remorseful",
+   "translations": [
+    "pełen wyrzutów sumienia",
+    "skruszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "remount",
+   "translations": [
+    "ponownie dosiąść konia",
+    "ponownie wsiąść"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "remounted",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "renunciation",
+   "translations": [
+    "wyrzeczenie",
+    "zrzeczenie się",
+    "zaparcie się"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reorganize",
+   "translations": [
+    "reorganizować",
+    "zreorganizować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "reorganizing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "reprieve",
+   "translations": [
+    "ułaskawienie",
+    "odroczenie kary",
+    "ulga"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "reprieved",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "reproachful",
+   "translations": [
+    "pełen wyrzutu",
+    "karcący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reproachfully",
+   "translations": [
+    "z wyrzutem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reprove",
+   "translations": [
+    "zganić",
+    "upomnieć",
+    "skarcić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "reproved",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "resemblance",
+   "translations": [
+    "podobieństwo"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "resent",
+   "translations": [
+    "czuć urazę",
+    "mieć za złe",
+    "oburzać się na"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "resented",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "resound",
+   "translations": [
+    "rozbrzmiewać",
+    "odbijać się echem"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "resounding",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "restful",
+   "translations": [
+    "uspokajający",
+    "spokojny",
+    "wypoczynkowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "restrain",
+   "translations": [
+    "powstrzymywać",
+    "ograniczać",
+    "powściągać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "restraining",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "reverent",
+   "translations": [
+    "pełen czci",
+    "pełen szacunku"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "reversal",
+   "translations": [
+    "odwrócenie",
+    "zwrot",
+    "cofnięcie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "revulsion",
+   "translations": [
+    "wstręt",
+    "odraza",
+    "gwałtowna zmiana"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rider",
+   "translations": [
+    "jeździec",
+    "motocyklista"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "riders",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "riderless",
+   "translations": [
+    "bez jeźdźca"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "riding-breeches",
+   "translations": [
+    "bryczesy",
+    "spodnie do konnej jazdy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rift",
+   "translations": [
+    "szczelina",
+    "pęknięcie",
+    "rozłam"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "rifts",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "right-o",
+   "translations": [
+    "w porządku",
+    "zgoda",
+    "dobrze (brytyjskie, potocznie)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rightful",
+   "translations": [
+    "prawowity",
+    "słuszny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rightfully",
+   "translations": [
+    "słusznie",
+    "zgodnie z prawem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rigorous",
+   "translations": [
+    "rygorystyczny",
+    "surowy",
+    "ścisły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "robin-like",
+   "translations": [
+    "jak rudzik",
+    "przypominający rudzika"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rock-bench",
+   "translations": [
+    "kamienna ławka",
+    "ławka w skale"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rocking-horse",
+   "translations": [
+    "koń na biegunach"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "roused",
+   "translations": [
+    "obudzony",
+    "poruszony",
+    "pobudzony (czas przeszły od rouse)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rubbish",
+   "translations": [
+    "śmieci",
+    "bzdury",
+    "odpady",
+    "krytykować"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ruddy",
+   "translations": [
+    "rumiany",
+    "czerwonawy",
+    "rudawy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "rueful",
+   "translations": [
+    "żałosny",
+    "skruszony",
+    "smutny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ruefully",
+   "translations": [
+    "z żalem",
+    "ze smutkiem",
+    "skruszony"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sacrificial",
+   "translations": [
+    "ofiarny",
+    "składany w ofierze"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sahib",
+   "translations": [
+    "sahib",
+    "pan (indyjski tytuł grzecznościowy dla Europejczyka)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "sahib's",
+     "code": ""
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "saint-like",
+   "translations": [
+    "święty",
+    "jak święty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "saintly-looking",
+   "translations": [
+    "wyglądający jak święty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sameness",
+   "translations": [
+    "jednostajność",
+    "monotonia",
+    "identyczność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sandyish",
+   "translations": [
+    "piaskowy",
+    "rudawy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scant",
+   "translations": [
+    "skąpy",
+    "nikły",
+    "ledwie wystarczający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scarved",
+   "translations": [
+    "owinięty (jak szalem)",
+    "otulony"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scatter",
+   "translations": [
+    "rozproszyć",
+    "rozsypać",
+    "rozrzucić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "scattered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "school-boyish",
+   "translations": [
+    "chłopięcy",
+    "jak uczniak"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scowl",
+   "translations": [
+    "marszczyć brwi",
+    "patrzeć ponuro",
+    "ponure spojrzenie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "scowled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "scraggy",
+   "translations": [
+    "chudy",
+    "kościsty",
+    "wyschnięty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scriptural",
+   "translations": [
+    "biblijny",
+    "z Pisma Świętego"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "scrutiny",
+   "translations": [
+    "baczna obserwacja",
+    "dokładne badanie",
+    "kontrola"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sea-smell",
+   "translations": [
+    "zapach morza"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sea-tide",
+   "translations": [
+    "przypływ morski",
+    "pływ"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "sea-tides",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "seemingly",
+   "translations": [
+    "pozornie",
+    "najwyraźniej"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "self",
+   "translations": [
+    "ja",
+    "własna osoba",
+    "jaźń"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "self-abasement",
+   "translations": [
+    "samoponiżenie",
+    "poniżanie samego siebie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "self-contained",
+   "translations": [
+    "zamknięty w sobie",
+    "samowystarczalny",
+    "opanowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "semi-consciousness",
+   "translations": [
+    "półprzytomność",
+    "stan na wpół świadomy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "senseless",
+   "translations": [
+    "bezsensowny",
+    "nieprzytomny",
+    "bezmyślny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sententious",
+   "translations": [
+    "moralizatorski",
+    "napuszony",
+    "pełen sentencji"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sentimentalist",
+   "translations": [
+    "sentymentalista",
+    "sentymentalna osoba"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sentimentalizin",
+   "translations": [
+    "rozczulając się (gwarowo: sentimentalizin’ = sentimentalizing)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "servant-girl",
+   "translations": [
+    "służąca",
+    "pokojówka"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "seventeen-year-old",
+   "translations": [
+    "siedemnastoletni",
+    "siedemnastolatek"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "shadow-shrouded",
+   "translations": [
+    "spowity cieniem"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sharp-cut",
+   "translations": [
+    "ostro zarysowany",
+    "wyraźny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "shatter",
+   "translations": [
+    "roztrzaskać",
+    "rozbić",
+    "zniszczyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "shattered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "shimmer",
+   "translations": [
+    "migotać",
+    "lśnić",
+    "migotanie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "shimmered",
+     "code": "past"
+    },
+    {
+     "form": "shimmering",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "shortness",
+   "translations": [
+    "krótkość",
+    "niski wzrost (shortness of breath = zadyszka)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "shoutin",
+   "translations": [
+    "krzycząc (gwarowo: shoutin’ = shouting)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "shrill",
+   "translations": [
+    "piskliwy",
+    "przenikliwy",
+    "piszczeć",
+    "wrzeszczeć"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "shrilled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sibilance",
+   "translations": [
+    "syczenie",
+    "głoski syczące",
+    "sybilanty"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "sibilances",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sidewise",
+   "translations": [
+    "bokiem",
+    "z boku",
+    "ukośnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "significance",
+   "translations": [
+    "znaczenie",
+    "waga",
+    "istotność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "silly",
+   "translations": [
+    "głupi",
+    "niemądry",
+    "śmieszny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "simplicity",
+   "translations": [
+    "prostota",
+    "naiwność",
+    "łatwość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sinful",
+   "translations": [
+    "grzeszny",
+    "występny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sip",
+   "translations": [
+    "sączyć",
+    "popijać małymi łykami",
+    "łyk"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "sipped",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "situate",
+   "translations": [
+    "umieścić",
+    "usytuować",
+    "położyć (situated = położony)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "situated",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sixpence",
+   "translations": [
+    "sześciopensówka (dawna brytyjska moneta)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sketchily",
+   "translations": [
+    "pobieżnie",
+    "szkicowo",
+    "niedbale"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sketchy",
+   "translations": [
+    "szkicowy",
+    "pobieżny",
+    "niedokładny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "skipped",
+   "translations": [
+    "pominął",
+    "przeskoczył",
+    "podskoczył (czas przeszły od skip)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "skyline",
+   "translations": [
+    "linia horyzontu",
+    "sylwetka miasta na tle nieba"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "slackness",
+   "translations": [
+    "luz",
+    "niedbałość",
+    "ospałość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "slay",
+   "translations": [
+    "zabić",
+    "ubić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "slaying",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "slit",
+   "translations": [
+    "szczelina",
+    "rozcięcie",
+    "rozciąć"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "slits",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "smelling-salts",
+   "translations": [
+    "sole trzeźwiące",
+    "sole do wąchania"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "smirch",
+   "translations": [
+    "zabrudzić",
+    "splamić",
+    "plama"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "smirching",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "smoke-ring",
+   "translations": [
+    "kółko dymu"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "smokin",
+   "translations": [
+    "paląc (gwarowo: smokin’ = smoking)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "smoking-room",
+   "translations": [
+    "palarnia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "smudge",
+   "translations": [
+    "rozmazać",
+    "zabrudzić",
+    "smuga",
+    "plama"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "smudged",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sniffle",
+   "translations": [
+    "pociągać nosem",
+    "pociąganie nosem"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "sniffling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "snipin",
+   "translations": [
+    "strzelając z ukrycia",
+    "docinając (gwarowo: snipin’ = sniping)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "snuffle",
+   "translations": [
+    "sapać",
+    "wąchać",
+    "pociągać nosem",
+    "chrapliwe sapanie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "snuffled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "snuggle",
+   "translations": [
+    "przytulać się",
+    "wtulać się",
+    "ułożyć się wygodnie"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "snuggled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "snugness",
+   "translations": [
+    "przytulność",
+    "wygoda",
+    "ciepło"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "soft-nosed",
+   "translations": [
+    "miękkonosy",
+    "(o pocisku) z miękką główką"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "softness",
+   "translations": [
+    "miękkość",
+    "łagodność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "solicitation",
+   "translations": [
+    "zabieganie",
+    "prośba",
+    "nagabywanie",
+    "zbieranie datków"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "soprano",
+   "translations": [
+    "sopran",
+    "śpiewaczka sopranowa"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "spangle",
+   "translations": [
+    "cekin",
+    "błyskotka",
+    "zdobić cekinami"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "spangled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "spatter",
+   "translations": [
+    "ochlapać",
+    "bryzgać",
+    "plama",
+    "bryzgi"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "specify",
+   "translations": [
+    "określać",
+    "precyzować",
+    "wyszczególniać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "specified",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "spectacular",
+   "translations": [
+    "spektakularny",
+    "widowiskowy",
+    "efektowny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "splutter",
+   "translations": [
+    "charkać",
+    "bełkotać",
+    "prychać",
+    "prychnięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "spooks",
+   "translations": [
+    "duchy",
+    "widma",
+    "upiory"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "spooky-eyed",
+   "translations": [
+    "o upiornym spojrzeniu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "spotless",
+   "translations": [
+    "nieskazitelny",
+    "bez skazy",
+    "czyściutki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "spraddle",
+   "translations": [
+    "rozkraczyć się",
+    "leżeć rozciągnięty"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "spraddled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "stalky",
+   "translations": [
+    "łodygowaty",
+    "wysoki i chudy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "star-gaze",
+   "translations": [
+    "wpatrywać się w gwiazdy",
+    "marzyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "star-gazing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "star-glow",
+   "translations": [
+    "blask gwiazd",
+    "poświata gwiazd"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "starkness",
+   "translations": [
+    "surowość",
+    "nagość",
+    "bezwzględna wyrazistość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "startle",
+   "translations": [
+    "przestraszyć",
+    "wystraszyć",
+    "zaskoczyć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "startled",
+   "translations": [
+    "przestraszony",
+    "wystraszony",
+    "zaskoczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "steadily",
+   "translations": [
+    "stale",
+    "równo",
+    "spokojnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "steady",
+   "translations": [
+    "stały",
+    "równy",
+    "spokojny",
+    "uspokajać"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "steadying",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "stealthily",
+   "translations": [
+    "ukradkiem",
+    "skradając się"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stealthy",
+   "translations": [
+    "ukradkowy",
+    "skradający się",
+    "cichy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stiff-lipped",
+   "translations": [
+    "opanowany",
+    "ze sztywną górną wargą"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stifle",
+   "translations": [
+    "dusić",
+    "tłumić",
+    "zdławić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "stifled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "stillness",
+   "translations": [
+    "cisza",
+    "bezruch",
+    "spokój"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stipulate",
+   "translations": [
+    "zastrzec",
+    "wyszczególnić",
+    "ustalić jako warunek"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "stipulated",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "stolid",
+   "translations": [
+    "flegmatyczny",
+    "nieporuszony",
+    "obojętny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "storm-king",
+   "translations": [
+    "król burzy",
+    "władca burzy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stoutish",
+   "translations": [
+    "dość tęgi",
+    "przy kości"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stow",
+   "translations": [
+    "schować",
+    "upchnąć",
+    "zapakować",
+    "(potocznie) przestać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "stowed",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "straggle",
+   "translations": [
+    "wlec się z tyłu",
+    "rozrastać się nieregularnie",
+    "rozpraszać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "straggling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "strangle",
+   "translations": [
+    "dusić",
+    "udusić",
+    "zadusić"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "strenuosity",
+   "translations": [
+    "wysiłek",
+    "intensywność",
+    "energiczność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "strenuosities",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "stumpy",
+   "translations": [
+    "krępy",
+    "przysadzisty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "stupendous",
+   "translations": [
+    "zdumiewający",
+    "kolosalny",
+    "niesamowity"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "subaltern",
+   "translations": [
+    "oficer niższej rangi (porucznik, podporucznik)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "subalterns",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sublimate",
+   "translations": [
+    "sublimować",
+    "uszlachetniać",
+    "przekształcać"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "sublimated",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sufficient",
+   "translations": [
+    "wystarczający",
+    "dostateczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "suitably",
+   "translations": [
+    "odpowiednio",
+    "stosownie",
+    "należycie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sullen",
+   "translations": [
+    "posępny",
+    "markotny",
+    "ponury"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sun-colored",
+   "translations": [
+    "w kolorze słońca",
+    "słonecznego koloru"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sun-gilded",
+   "translations": [
+    "pozłocony słońcem",
+    "w złotej poświacie słońca"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sunbleached",
+   "translations": [
+    "wybielony przez słońce",
+    "wyblakły od słońca"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sundry",
+   "translations": [
+    "różny",
+    "rozmaity",
+    "różnorodny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "superintend",
+   "translations": [
+    "nadzorować",
+    "doglądać",
+    "kierować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "superintended",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "supple",
+   "translations": [
+    "gibki",
+    "giętki",
+    "elastyczny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sure-footed",
+   "translations": [
+    "pewnie stąpający",
+    "stabilny",
+    "pewny kroku"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "swathed",
+   "translations": [
+    "owinięty",
+    "spowity",
+    "otulony"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "sweet-tempered",
+   "translations": [
+    "łagodny",
+    "o miłym usposobieniu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "swingin",
+   "translations": [
+    "wymachując",
+    "bujając (gwarowo: swingin’ = swinging)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "swirl",
+   "translations": [
+    "wirować",
+    "krążyć",
+    "wir"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "swirled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "sybaritic",
+   "translations": [
+    "zbytkowny",
+    "zamiłowany w luksusie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "syce",
+   "translations": [
+    "stajenny",
+    "stangret (w Indiach)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "t-take",
+   "translations": [
+    "w-weź (jąkanie się)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tactless",
+   "translations": [
+    "nietaktowny",
+    "bezceremonialny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "talker",
+   "translations": [
+    "rozmówca",
+    "mówca",
+    "gaduła"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "talkin",
+   "translations": [
+    "gadając",
+    "mówiąc (gwarowo: talkin’ = talking)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "talking-machine",
+   "translations": [
+    "maszyna do mówienia",
+    "(dawn.) gramofon"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "taper",
+   "translations": [
+    "cienka świeca",
+    "stożkowaty kształt",
+    "zwężać się"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tardiness",
+   "translations": [
+    "spóźnienie",
+    "opieszałość",
+    "powolność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tattered",
+   "translations": [
+    "poszarpany",
+    "obdarty",
+    "w strzępach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tawny-bearded",
+   "translations": [
+    "o rudobrązowej brodzie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tea-less",
+   "translations": [
+    "bez herbaty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tea-table",
+   "translations": [
+    "stolik do herbaty"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tear-pointed",
+   "translations": [
+    "ze łzami na końcach rzęs"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tearless",
+   "translations": [
+    "bez łez",
+    "suchy (o oczach)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ten-foot",
+   "translations": [
+    "dziesięciostopowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ten-twenty-thirty",
+   "translations": [
+    "tani (10–20–30 centów) wypad rozrywkowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tend",
+   "translations": [
+    "pielęgnować",
+    "opiekować się",
+    "mieć skłonność"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "tended",
+     "code": "past"
+    },
+    {
+     "form": "tending",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "tensely",
+   "translations": [
+    "w napięciu",
+    "z napięciem",
+    "sztywno"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tent-pole",
+   "translations": [
+    "słup namiotowy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "terrier-eyed",
+   "translations": [
+    "z oczami jak terier",
+    "wpatrzony wyczekująco"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "terrifying",
+   "translations": [
+    "przerażający"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "thereafter",
+   "translations": [
+    "potem",
+    "odtąd",
+    "po tym"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "thinkin",
+   "translations": [
+    "myśląc (gwarowo: thinkin’ = thinking)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "thirst-tortured",
+   "translations": [
+    "dręczony pragnieniem"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "throughout",
+   "translations": [
+    "przez cały",
+    "na całym",
+    "wszędzie"
+   ],
+   "pos": [
+    "prep",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "throw-back",
+   "translations": [
+    "atawizm",
+    "powrót do przeszłości",
+    "nawrót"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "thunderously",
+   "translations": [
+    "grzmiąco",
+    "z hukiem",
+    "ogłuszająco"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tinge",
+   "translations": [
+    "odcień",
+    "domieszka",
+    "lekkie zabarwienie"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tinkly",
+   "translations": [
+    "dźwięczny",
+    "brzęczący",
+    "delikatnie dzwoniący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tomtoms",
+   "translations": [
+    "tam-tamy",
+    "bębny afrykańskie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "topi",
+   "translations": [
+    "hełm tropikalny",
+    "korkowy hełm"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "torchlight",
+   "translations": [
+    "światło pochodni",
+    "światło latarki"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "torpor",
+   "translations": [
+    "otępienie",
+    "odrętwienie",
+    "apatia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tow-headed",
+   "translations": [
+    "jasnowłosy",
+    "z kłakowatymi jasnymi włosami"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "transcriber",
+   "translations": [
+    "przepisywacz",
+    "transkrybent"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "transcriber's",
+     "code": ""
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "transfigure",
+   "translations": [
+    "przemienić",
+    "odmienić",
+    "przeobrazić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "transfiguring",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "tree-top",
+   "translations": [
+    "czubek drzewa",
+    "korona drzewa"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "tree-tops",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "tremendous",
+   "translations": [
+    "ogromny",
+    "olbrzymi",
+    "niesamowity"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tremulously",
+   "translations": [
+    "drżąco",
+    "z drżeniem"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tribal",
+   "translations": [
+    "plemienny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "trickle",
+   "translations": [
+    "ciec",
+    "sączyć się",
+    "strużka"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "trickled",
+     "code": "past"
+    },
+    {
+     "form": "trickling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "trois",
+   "translations": [
+    "(fr.) trzy (à trois = we troje)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tumble",
+   "translations": [
+    "przewrócić się",
+    "spadać",
+    "lecieć",
+    "upadek"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "tumbling",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "turf",
+   "translations": [
+    "darń",
+    "murawa",
+    "(potocznie) teren",
+    "rewir"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "turnin",
+   "translations": [
+    "odkręcając",
+    "zmieniając (gwarowo: turnin’ = turning)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "turquoised",
+   "translations": [
+    "ozdobiony turkusami",
+    "w kolorze turkusowym"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "tweak",
+   "translations": [
+    "szarpnąć",
+    "uszczypnąć",
+    "poprawić",
+    "uszczypnięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "tweaked",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "twice-breathed",
+   "translations": [
+    "dwukrotnie oddychany",
+    "zużyty (o powietrzu)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "twinge",
+   "translations": [
+    "ukłucie",
+    "skurcz",
+    "nagły ból"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "two-man",
+   "translations": [
+    "dwuosobowy",
+    "dla dwóch osób"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "two-three",
+   "translations": [
+    "dwa-trzy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "typographical",
+   "translations": [
+    "typograficzny",
+    "drukarski"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "ulterior",
+   "translations": [
+    "ukryty",
+    "dalszy (ulterior motive = ukryty motyw)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unafraid",
+   "translations": [
+    "nieustraszony",
+    "niezlękniony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unalloyed",
+   "translations": [
+    "niczym niezmącony",
+    "czysty",
+    "nieskażony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unassisted",
+   "translations": [
+    "bez pomocy",
+    "samodzielny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "uncaring",
+   "translations": [
+    "obojętny",
+    "nieczuły"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unceasingly",
+   "translations": [
+    "nieustannie",
+    "bez przerwy"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unchallenged",
+   "translations": [
+    "niekwestionowany",
+    "niezakwestionowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undaunted",
+   "translations": [
+    "nieustraszony",
+    "niezrażony",
+    "niezłomny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undeceive",
+   "translations": [
+    "wyprowadzić z błędu",
+    "otworzyć oczy"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "undeceived",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "undependable",
+   "translations": [
+    "niesolidny",
+    "zawodny",
+    "niepewny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undisguised",
+   "translations": [
+    "nieukrywany",
+    "jawny",
+    "niemaskowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undisturbed",
+   "translations": [
+    "niezakłócony",
+    "nietknięty",
+    "spokojny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undone",
+   "translations": [
+    "niewykonany",
+    "rozpięty",
+    "zgubiony",
+    "zrujnowany"
+   ],
+   "pos": [
+    "adj",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "undoubtedly",
+   "translations": [
+    "niewątpliwie",
+    "bez wątpienia"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unembarrassed",
+   "translations": [
+    "bez skrępowania",
+    "niespeszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unemotionally",
+   "translations": [
+    "beznamiętnie",
+    "bez emocji"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unenforceability",
+   "translations": [
+    "niewykonalność (prawna)",
+    "niemożność wyegzekwowania"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unexacting",
+   "translations": [
+    "niewymagający",
+    "łatwy w obsłudze"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unexplored",
+   "translations": [
+    "niezbadany",
+    "niezgłębiony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unfairly",
+   "translations": [
+    "niesprawiedliwie",
+    "nieuczciwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unfold",
+   "translations": [
+    "rozwijać",
+    "rozkładać",
+    "odsłaniać się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "unfolded",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "unfriendly",
+   "translations": [
+    "nieprzyjazny",
+    "niegościnny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unguessable",
+   "translations": [
+    "niemożliwy do odgadnięcia",
+    "nieodgadniony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unharmed",
+   "translations": [
+    "nietknięty",
+    "bez szwanku"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unheard",
+   "translations": [
+    "niesłyszany",
+    "niewysłuchany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unholy",
+   "translations": [
+    "bezbożny",
+    "haniebny",
+    "(potocznie) okropny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unhurried",
+   "translations": [
+    "niespieszny",
+    "spokojny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unimpressed",
+   "translations": [
+    "nieporuszony",
+    "niewzruszony",
+    "bez wrażenia"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unlamented",
+   "translations": [
+    "niepłakany",
+    "niewzbudzający żalu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unlighted",
+   "translations": [
+    "niezapalony",
+    "nieoświetlony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unlink",
+   "translations": [
+    "odłączyć",
+    "rozłączyć",
+    "usunąć odsyłacz"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unluckily",
+   "translations": [
+    "pechowo",
+    "niefortunnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unnamable",
+   "translations": [
+    "nienazywalny",
+    "niewypowiedziany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unobstructed",
+   "translations": [
+    "niezasłonięty",
+    "wolny",
+    "niczym nieprzesłonięty"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unoriginal",
+   "translations": [
+    "nieoryginalny",
+    "wtórny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unostentatious",
+   "translations": [
+    "bez ostentacji",
+    "skromny",
+    "dyskretny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unpardonable",
+   "translations": [
+    "niewybaczalny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unprotected",
+   "translations": [
+    "niezabezpieczony",
+    "bezbronny",
+    "nieobjęty ochroną"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unquestioning",
+   "translations": [
+    "bezkrytyczny",
+    "ślepo ufny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unroll",
+   "translations": [
+    "rozwijać",
+    "rozwinąć (zwój)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "unrolled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsatisfied",
+   "translations": [
+    "niezaspokojony",
+    "niezadowolony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsmiling",
+   "translations": [
+    "bez uśmiechu",
+    "poważny",
+    "surowy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsociable",
+   "translations": [
+    "nietowarzyski",
+    "stroniący od ludzi"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsolicited",
+   "translations": [
+    "niezamówiony",
+    "nieproszony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsophisticated",
+   "translations": [
+    "prostoduszny",
+    "nieskomplikowany",
+    "naiwny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unstartled",
+   "translations": [
+    "niewystraszony",
+    "niezaskoczony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unsteadily",
+   "translations": [
+    "chwiejnie",
+    "niepewnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "untenable",
+   "translations": [
+    "nie do utrzymania",
+    "nie do obronienia"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "untried",
+   "translations": [
+    "niewypróbowany",
+    "nieprzetestowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unutterably",
+   "translations": [
+    "niewypowiedzianie",
+    "nieopisanie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unvoiced",
+   "translations": [
+    "niewypowiedziany",
+    "niewyrażony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwholesomely",
+   "translations": [
+    "niezdrowo",
+    "szkodliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwieldiness",
+   "translations": [
+    "niezgrabność",
+    "ciężkość",
+    "nieporęczność"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwielidy",
+   "translations": [
+    "niezgrabnie (prawdopodobny błąd druku: unwieldily)"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwind",
+   "translations": [
+    "odwijać",
+    "rozwijać",
+    "odprężyć się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "unwound",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwinking",
+   "translations": [
+    "niemrugający",
+    "uporczywy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "unwrap",
+   "translations": [
+    "rozpakować",
+    "odwinąć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "up-hill",
+   "translations": [
+    "pod górę",
+    "trudny",
+    "żmudny"
+   ],
+   "pos": [
+    "adj",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "upholster",
+   "translations": [
+    "obijać tapicerką",
+    "tapicerować"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "upholstered",
+   "translations": [
+    "obity tapicerką",
+    "tapicerowany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "upon",
+   "translations": [
+    "na",
+    "po"
+   ],
+   "pos": [
+    "prep"
+   ],
+   "auto": true
+  },
+  {
+   "word": "upraised",
+   "translations": [
+    "podniesiony",
+    "uniesiony"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "uprise",
+   "translations": [
+    "powstać",
+    "unieść się",
+    "wznieść się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "uprose",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "upward",
+   "translations": [
+    "w górę",
+    "do góry",
+    "wzwyż"
+   ],
+   "pos": [
+    "adv",
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "upwind",
+   "translations": [
+    "pod wiatr",
+    "z nawietrznej"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "urge",
+   "translations": [
+    "nakłaniać",
+    "ponaglać",
+    "potrzeba",
+    "impuls"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "urged",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "usa",
+   "translations": [
+    "USA",
+    "Stany Zjednoczone"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "vehemence",
+   "translations": [
+    "zapalczywość",
+    "gwałtowność",
+    "żarliwość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "veritable",
+   "translations": [
+    "prawdziwy",
+    "autentyczny",
+    "istny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "viewpoint",
+   "translations": [
+    "punkt widzenia",
+    "stanowisko"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "viewpoints",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "villainy",
+   "translations": [
+    "nikczemność",
+    "łotrostwo",
+    "zbrodnia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "vitality",
+   "translations": [
+    "żywotność",
+    "witalność",
+    "energia"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "vivid",
+   "translations": [
+    "żywy",
+    "wyrazisty",
+    "barwny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "vividly",
+   "translations": [
+    "żywo",
+    "wyraziście"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "volubly",
+   "translations": [
+    "wylewnie",
+    "potoczyście",
+    "gadatliwie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "waggle",
+   "translations": [
+    "machać",
+    "kiwać",
+    "poruszać",
+    "kiwnięcie"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "waggled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "waist-deep",
+   "translations": [
+    "po pas",
+    "sięgający do pasa"
+   ],
+   "pos": [
+    "adj",
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wanna",
+   "translations": [
+    "chcę",
+    "chcesz (potocznie: wanna = want to)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wantin",
+   "translations": [
+    "chcąc",
+    "brakując (gwarowo: wantin’ = wanting)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "warnin",
+   "translations": [
+    "ostrzeżenie (gwarowo: warnin’ = warning)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "warren",
+   "translations": [
+    "królikarnia",
+    "sieć nor",
+    "labirynt"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "warrens",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "was",
+   "translations": [
+    "był",
+    "była",
+    "było"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wasn't",
+   "translations": [
+    "nie był",
+    "nie była",
+    "nie było"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "watchful",
+   "translations": [
+    "czujny",
+    "uważny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "watchin",
+   "translations": [
+    "oglądając",
+    "obserwując (gwarowo: watchin’ = watching)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "waver",
+   "translations": [
+    "wahać się",
+    "chwiać się",
+    "drżeć"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "wavered",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "we-ell",
+   "translations": [
+    "no cóż… (przeciągnięte „well”)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wearer",
+   "translations": [
+    "osoba nosząca",
+    "użytkownik (ubrania)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "weather-beaten",
+   "translations": [
+    "ogorzały",
+    "zniszczony przez pogodę"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wedding-ring",
+   "translations": [
+    "obrączka ślubna"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "weighty",
+   "translations": [
+    "ważki",
+    "poważny",
+    "ciężki"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "weird-sounding",
+   "translations": [
+    "dziwnie brzmiący"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "well-kept",
+   "translations": [
+    "zadbany",
+    "utrzymany w dobrym stanie"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "well-meant",
+   "translations": [
+    "w dobrej wierze",
+    "życzliwy",
+    "z dobrymi intencjami"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "well-versed",
+   "translations": [
+    "biegły",
+    "dobrze obeznany"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "were",
+   "translations": [
+    "byli",
+    "były",
+    "byłeś",
+    "byłaś",
+    "byliście"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "weren't",
+   "translations": [
+    "nie byli",
+    "nie były",
+    "nie byłeś"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "whack",
+   "translations": [
+    "walnąć",
+    "uderzyć",
+    "uderzenie",
+    "(potocznie) działka"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wheedle",
+   "translations": [
+    "przymilać się",
+    "zachęcać pochlebstwem",
+    "wyłudzić"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "wheedled",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "whereby",
+   "translations": [
+    "przez co",
+    "dzięki czemu"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wherein",
+   "translations": [
+    "w czym",
+    "gdzie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "whisperings",
+   "translations": [
+    "szepty",
+    "szmery",
+    "pogłoski"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "white-faced",
+   "translations": [
+    "blady",
+    "o białej twarzy"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "white-lipped",
+   "translations": [
+    "o zbielałych ustach",
+    "blady z gniewu lub strachu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wholly",
+   "translations": [
+    "całkowicie",
+    "w pełni",
+    "zupełnie"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "whoop",
+   "translations": [
+    "okrzyk",
+    "wrzask",
+    "wołanie",
+    "krzyczeć radośnie"
+   ],
+   "pos": [
+    "noun",
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wifehood",
+   "translations": [
+    "stan żony",
+    "bycie żoną",
+    "małżeństwo"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wild-goose",
+   "translations": [
+    "(wild-goose chase) pogoń za niemożliwym",
+    "gonitwa za mrzonką"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "will-o'-the-wisp",
+   "translations": [
+    "błędny ognik",
+    "złudzenie"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wince",
+   "translations": [
+    "skrzywić się z bólu",
+    "wzdrygnąć się"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "forms": [
+    {
+     "form": "winced",
+     "code": "past"
+    },
+    {
+     "form": "wincing",
+     "code": "ing"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "wind-carven",
+   "translations": [
+    "wyrzeźbiony przez wiatr"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wind-written",
+   "translations": [
+    "zapisany przez wiatr"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "window-pane",
+   "translations": [
+    "szyba okienna",
+    "okno"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "windswept",
+   "translations": [
+    "smagany wiatrem",
+    "wystawiony na wiatr"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "witless",
+   "translations": [
+    "bezmyślny",
+    "głupi",
+    "pozbawiony rozumu"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "womanish",
+   "translations": [
+    "niewieści",
+    "kobiecy (często pejoratywnie)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "womanliness",
+   "translations": [
+    "kobiecość",
+    "niewieściość"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "women's",
+   "translations": [
+    "kobiet (dopełniacz od women)",
+    "należący do kobiet"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wonderingly",
+   "translations": [
+    "z zadziwieniem",
+    "w zdumieniu"
+   ],
+   "pos": [
+    "adv"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wont",
+   "translations": [
+    "przyzwyczajony",
+    "zwyczaj (be wont to = mieć zwyczaj)"
+   ],
+   "pos": [
+    "adj",
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "word-trap",
+   "translations": [
+    "pułapka słowna",
+    "podstęp słowny"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "word-traps",
+     "code": "pl"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "worshipful",
+   "translations": [
+    "pełen czci",
+    "wielbiący",
+    "czcigodny"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wot",
+   "translations": [
+    "co (gwarowo: wot = what)"
+   ],
+   "pos": [
+    "pron"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wrack",
+   "translations": [
+    "zniszczenie",
+    "wrak",
+    "wodorosty (gone to wrack and ruin = pójść w ruinę)"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wrench",
+   "translations": [
+    "wyrwać",
+    "wykręcić",
+    "szarpnąć",
+    "klucz nastawny"
+   ],
+   "pos": [
+    "verb",
+    "noun"
+   ],
+   "forms": [
+    {
+     "form": "wrenched",
+     "code": "past"
+    }
+   ],
+   "auto": true
+  },
+  {
+   "word": "writing-desk",
+   "translations": [
+    "biurko",
+    "sekretarzyk"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wry",
+   "translations": [
+    "krzywy",
+    "ironiczny",
+    "kwaśny (o uśmiechu)"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "wuz",
+   "translations": [
+    "był (gwarowo: wuz = was)"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "auto": true
+  },
+  {
+   "word": "y-yes",
+   "translations": [
+    "t-tak (jąkanie się)"
+   ],
+   "pos": [
+    "intj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "yellow-haired",
+   "translations": [
+    "jasnowłosy",
+    "o żółtych włosach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "yellow-robed",
+   "translations": [
+    "w żółtych szatach"
+   ],
+   "pos": [
+    "adj"
+   ],
+   "auto": true
+  },
+  {
+   "word": "yeux",
+   "translations": [
+    "(fr.) oczy"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "auto": true
+  }
+ ]
+}
